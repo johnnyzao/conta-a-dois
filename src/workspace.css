@@ -1,0 +1,562 @@
+.graphite.app-shell .app-content {
+  background: var(--ec-bg);
+}
+
+.app-shell .sidebar .editorial-wordmark {
+  gap: 8px;
+  font-size: 18px;
+}
+
+.app-shell .sidebar .editorial-wordmark svg {
+  width: 28px;
+  height: 28px;
+}
+
+.workspace-shell.graphite.app-shell .page-heading {
+  margin-bottom: 16px;
+}
+
+.workspace-shell.graphite.app-shell .page-actions .page-primary {
+  min-height: 44px;
+  padding-inline: 12px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.history-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-block-end: 14px;
+}
+
+.workspace-shell.graphite.app-shell .history-actions .filter-bar {
+  margin: 0;
+}
+
+.workspace-shell.graphite.app-shell .history-actions > .btn {
+  min-height: 44px;
+  margin-inline-start: auto;
+  font-size: 12px;
+}
+
+.graphite.app-shell .page-heading h1 {
+  font-size: clamp(31px, 3.7vw, 49px);
+  font-weight: 630;
+  letter-spacing: -0.065em;
+}
+
+.graphite.app-shell .page-heading p {
+  font-size: 13px;
+  color: var(--ec-muted);
+}
+
+@media (max-width: 700px) {
+  .workspace-shell.graphite.app-shell .page-heading {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .workspace-shell.graphite.app-shell .page-heading p {
+    max-width: none;
+  }
+
+  .workspace-shell.graphite.app-shell .page-actions {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    gap: 10px;
+  }
+
+  .workspace-shell.graphite.app-shell .page-actions .quick-add {
+    display: none;
+  }
+
+  .workspace-shell.graphite.app-shell .history-actions .filter-bar {
+    width: 100%;
+  }
+
+  .workspace-shell .overview-shortcuts {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .workspace-shell .overview-shortcuts button {
+    text-align: start;
+  }
+
+  .em-comum-ui .modal :is(.field > span:first-child, .modal-top p) {
+    font-size: 13px;
+  }
+
+  .em-comum-ui .onboarding-modal .modal-top,
+  .em-comum-ui .onboarding-modal .data-form {
+    padding: 16px;
+  }
+
+  .em-comum-ui .onboarding-modal .modal-top p {
+    line-height: 1.45;
+  }
+
+  .em-comum-ui .onboarding-modal .form-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px 10px;
+  }
+
+  .em-comum-ui .onboarding-modal .form-grid > .field.full {
+    grid-column: 1 / -1;
+  }
+}
+
+.app-shell .perspective-row > .ec-segmented {
+  min-width: 0;
+}
+
+.app-shell .perspective-row > .ec-segmented button {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: clamp(92px, 19vw, 175px);
+}
+
+.financial-dashboard.espresso-dashboard {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+  margin-bottom: 22px;
+}
+
+.overview-board {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  align-items: start;
+  gap: 16px;
+  min-width: 0;
+}
+
+.overview-shortcuts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.overview-shortcuts button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 13px;
+  border: 1px solid var(--ec-border);
+  border-radius: 8px;
+  background: var(--ec-surface);
+  color: var(--ec-ink);
+}
+
+.overview-shortcuts button:is(:hover, :focus-visible) {
+  border-color: var(--ec-focus);
+}
+
+.overview-shortcuts svg {
+  color: var(--ec-accent);
+}
+
+.ec-money-flow-item > small {
+  color: var(--ec-muted);
+}
+
+.overview-primary,
+.overview-secondary {
+  display: grid;
+  align-content: start;
+  gap: 14px;
+  min-width: 0;
+}
+
+.overview-detail-content {
+  display: grid;
+  min-width: 0;
+  gap: 16px;
+}
+
+.overview-details-trigger {
+  display: none;
+}
+
+.overview-board .ec-balance-label {
+  font-size: 14px;
+}
+
+.overview-board .ec-balance-label .icon-btn {
+  width: 28px;
+  height: 28px;
+  min-height: 28px;
+  padding: 0;
+  border-color: transparent;
+  background: transparent;
+  color: var(--ec-balance-muted);
+}
+
+.graphite.app-shell .ec-money-flow-item .progress {
+  height: 7px;
+}
+
+.overview-expense-filter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-bottom: 10px;
+  color: var(--ec-muted);
+  font-size: 13px;
+}
+
+.em-comum-ui .app-shell .ec-table :is(th, td) {
+  font-size: 13px;
+}
+
+.em-comum-ui .app-shell .ec-table td {
+  color: var(--ec-ink);
+}
+
+.overview-expense-link {
+  display: block;
+  max-width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  text-align: start;
+  color: var(--ec-accent);
+  overflow-wrap: anywhere;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.overview-expense-link:hover {
+  color: var(--ec-ink);
+}
+
+.overview-expenses-list {
+  display: none;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.overview-expenses-list li + li {
+  border-top: 1px solid var(--ec-border);
+}
+
+.overview-expenses-list button {
+  display: grid;
+  width: 100%;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 0;
+  border: 0;
+  background: transparent;
+  color: var(--ec-ink);
+  text-align: left;
+}
+
+.overview-expenses-list time {
+  display: grid;
+  place-items: center;
+  min-width: 36px;
+  min-height: 36px;
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+  border: 1px solid var(--ec-border);
+  border-radius: 8px;
+  color: var(--ec-accent);
+}
+
+.overview-expense-name,
+.overview-expense-value {
+  display: grid;
+  gap: 4px;
+}
+
+.overview-expense-name {
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.overview-expense-name small {
+  color: var(--ec-muted);
+}
+
+.overview-expense-value {
+  justify-items: end;
+  font-size: 12px;
+}
+
+.graphite.app-shell .overview-settlement .settlement {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.overview-settlement .settlement small {
+  color: var(--ec-muted);
+}
+
+.overview-settlement .settlement strong b {
+  color: var(--ec-accent);
+}
+
+.graphite.app-shell .overview-secondary .dashboard-cards {
+  display: block;
+  padding: clamp(16px, 2.1vw, 24px);
+}
+
+.overview-secondary .dashboard-cards h2 {
+  font-size: 17px;
+  font-weight: 670;
+}
+
+.espresso-dashboard :is(.dashboard-cards, .cash-panel, .calendar-panel, .plan-summary) {
+  border-radius: 16px;
+}
+
+.overview-card-art {
+  border-radius: 12px;
+}
+
+[data-ec-motion='full'] .overview-card-art::after {
+  z-index: 2;
+}
+
+.graphite.app-shell .preview-card-select select {
+  padding-inline-end: 33px;
+}
+
+.graphite.app-shell .preview-card-select .ec-select > svg {
+  top: calc(50% - 8px);
+  right: 10px;
+}
+
+.graphite.app-shell .filter-bar > .ec-select {
+  flex: 0 1 auto;
+  width: auto;
+  max-width: 100%;
+  margin: 0;
+}
+
+.graphite.app-shell .filter-bar > .ec-select select {
+  margin: 0;
+  padding-inline-end: 33px;
+}
+
+.em-comum-ui[data-tone] .modal {
+  border-radius: 16px;
+}
+
+.em-comum-ui .toast,
+html[data-surface='app'] .em-comum-ui .toast {
+  background: transparent;
+  border: 0;
+  padding: 0;
+  box-shadow: none;
+}
+
+.em-comum-ui .toast .ec-notice {
+  background: var(--ec-surface);
+  box-shadow: 0 6px 30px #0004;
+}
+
+@media (max-width: 760px) {
+  .overview-board {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .workspace-shell.graphite.app-shell .filter-bar {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    align-items: stretch;
+  }
+
+  .workspace-shell.graphite.app-shell .filter-bar > .ec-select {
+    width: 100%;
+  }
+
+  .workspace-shell.graphite.app-shell
+    .filter-bar
+    > .ec-select
+    > :is(select:not([hidden]), .ec-select-trigger) {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    max-width: 100%;
+    min-height: 44px;
+    padding-inline-start: 10px;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    font-size: 12px;
+  }
+
+  .workspace-shell.graphite.app-shell .filter-bar > .ec-select > select:not([hidden]) {
+    padding-inline-end: 30px;
+  }
+
+  .workspace-shell.graphite.app-shell .filter-bar > :not(.ec-select) {
+    grid-column: 1 / -1;
+  }
+
+  .workspace-shell.graphite.app-shell .bills-table-panel .ec-table {
+    display: block;
+    min-width: 0;
+  }
+
+  .bills-table-panel thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .bills-table-panel tbody {
+    display: block;
+  }
+
+  .bills-table-panel tbody > tr {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 8px;
+    padding: 12px;
+  }
+
+  .bills-table-panel tbody > tr + tr {
+    border-top: 1px solid var(--ec-border);
+  }
+
+  .workspace-shell.graphite.app-shell .bills-table-panel td {
+    display: block;
+    min-width: 0;
+    padding: 0;
+    border: 0;
+  }
+
+  .bills-table-panel .bill-title-cell {
+    grid-row: 1;
+    grid-column: 1;
+  }
+
+  .bills-table-panel .amount-cell {
+    grid-row: 1;
+    grid-column: 2;
+    text-align: right;
+  }
+
+  .bills-table-panel :is(.bill-shares-cell, .bill-paid-cell, .bill-actions-cell) {
+    grid-column: 1 / -1;
+  }
+
+  .bills-table-panel .cell-title strong {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .workspace-shell.graphite.app-shell .bills-table-panel .payment-detail-button {
+    display: flex;
+    width: 100%;
+    min-height: 32px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .bills-table-panel .bill-actions-cell .row-actions {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    padding-top: 8px;
+    border-top: 1px solid var(--ec-border);
+  }
+
+  .overview-details-trigger {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    min-height: 46px;
+    gap: 9px;
+    padding: 0 13px;
+    border: 1px solid var(--ec-border);
+    border-radius: 9px;
+    background: var(--ec-surface);
+    color: var(--ec-ink);
+    font-size: 13px;
+    font-weight: 600;
+    text-align: left;
+  }
+
+  .overview-details-trigger:hover {
+    background: var(--ec-inset);
+  }
+
+  .overview-details-trigger > svg {
+    color: var(--ec-accent);
+  }
+
+  .overview-details-trigger > svg:last-child {
+    margin-inline-start: auto;
+  }
+
+  .overview-details[data-open='true'] .overview-details-trigger > svg:last-child {
+    transform: rotate(180deg);
+  }
+
+  .overview-details[data-open='false'] .overview-detail-content {
+    display: none;
+  }
+
+  .overview-detail-content {
+    margin-top: 12px;
+  }
+
+  .overview-expenses-table {
+    display: none;
+  }
+
+  .overview-expenses-list {
+    display: block;
+  }
+
+  .overview-expense-value .wide-amount {
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 360px) {
+  .graphite.app-shell .page-heading > div:first-child {
+    min-width: 0;
+  }
+
+  .graphite.app-shell .page-heading h1 {
+    font-size: 27px;
+    overflow-wrap: anywhere;
+  }
+
+  .graphite.app-shell .member-heading strong {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 440px) {
+  .workspace-shell .page-primary > svg {
+    display: none;
+  }
+}

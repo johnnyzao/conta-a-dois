@@ -1,0 +1,42 @@
+{
+  "name": "conta-a-dois",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run src",
+    "test:banking": "node --test server/banking.test.ts",
+    "test:e2e": "playwright test",
+    "audit:a11y": "node scripts/audit.mjs",
+    "format": "prettier --write src tests scripts vite.config.ts playwright.config.ts PRODUCT.md DESIGN.md README.md index.html package.json",
+    "dev": "vite",
+    "banking:setup": "powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File scripts/setup-banking.ps1",
+    "build": "tsc -b && vite build",
+    "build:app": "tsc -b && vite build --mode app",
+    "lint": "oxlint",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource-variable/rethink-sans": "^5.3.0",
+    "lucide-react": "^1.71.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.0",
+    "@fontsource-variable/bricolage-grotesque": "^5.3.0",
+    "@fontsource-variable/geist": "^5.3.0",
+    "@fontsource-variable/source-sans-3": "^5.3.1",
+    "@playwright/test": "^1.65.0",
+    "@types/node": "^24.19.2",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "oxlint": "^1.90.0",
+    "prettier": "^3.9.10",
+    "typescript": "~7.0.2",
+    "vite": "^8.3.6",
+    "vitest": "^5.1.0"
+  }
+}

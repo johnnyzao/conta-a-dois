@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="340" viewBox="0 0 1040 340" role="img" aria-labelledby="title description">
+  <title id="title">Conta a Dois</title>
+  <desc id="description">Capa em espresso, marfim e champanhe com o símbolo dos dois elos da identidade Em comum.</desc>
+  <defs>
+    <linearGradient id="espresso" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#191613"/>
+      <stop offset="1" stop-color="#2B2119"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#E5BB7D" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#E5BB7D" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#E5BB7D" opacity=".18"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect width="1040" height="340" rx="26"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path d="M0 0h1040v340H0z" fill="url(#espresso)"/>
+    <path d="M699 0h341v340H699z" fill="url(#grid)"/>
+    <ellipse cx="872" cy="172" rx="256" ry="206" fill="url(#light)"/>
+    <g fill="none" stroke="#E5BB7D">
+      <path d="M699 32v276" opacity=".28"/>
+      <circle cx="869" cy="171" r="111" opacity=".28" stroke-dasharray="2 7"/>
+      <circle cx="869" cy="171" r="91" opacity=".24"/>
+      <path d="M743 171h22m208 0h22M869 45v22m0 208v22" opacity=".45"/>
+    </g>
+    <g transform="translate(786 88) scale(2.6)" fill="none" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round">
+      <path stroke="#F7F2E9" d="M32 18h-6a14 14 0 0 0 0 28h5a9 9 0 0 0 9-9v-3"/>
+      <path stroke="#E5BB7D" d="M32 46h6a14 14 0 0 0 0-28h-5a9 9 0 0 0-9 9v3"/>
+    </g>
+    <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+      <text x="54" y="79" fill="#E5BB7D" font-size="26" font-weight="680" letter-spacing="5">EM COMUM</text>
+      <text x="49" y="193" fill="#F7F2E9" font-size="96" font-weight="730" letter-spacing="-5">Conta a Dois</text>
+      <path d="M54 239h596" stroke="#E5BB7D" opacity=".34"/>
+      <text x="54" y="291" fill="#E5BB7D" font-size="31" font-weight="480">Dois elos, uma conta.</text>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="1039" height="339" rx="25.5" fill="none" stroke="#E5BB7D" opacity=".35"/>
+</svg>

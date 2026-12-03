@@ -1,0 +1,40 @@
+.banking-panel {
+  margin-block: 1rem;
+}
+
+.banking-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 0.75rem;
+}
+
+.banking-actions .ec-field {
+  flex: 1 1 11rem;
+  max-width: 17rem;
+}
+
+.banking-actions .inline-actions {
+  margin: 0;
+}
+
+.banking-period {
+  display: block;
+  margin-top: 0.5rem;
+}
+
+.banking-results,
+.banking-panel .ec-notice {
+  margin-block: 0.75rem;
+}
+
+.banking-movement {
+  display: grid;
+  gap: 0.2rem;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+
+.banking-movement time {
+  font-size: 0.8em;
+}

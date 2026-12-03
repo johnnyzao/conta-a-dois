@@ -1,0 +1,2243 @@
+/* Workspace layout and view-specific styles. The palette comes from Em comum. */
+.calendar-mobile-date {
+  display: none;
+}
+html[data-surface='app'] {
+  background: var(--em-espresso);
+  color-scheme: dark;
+}
+html[data-surface='app'] body {
+  background: var(--em-espresso);
+}
+.app-shell.graphite {
+  --blue: var(--ec-accent);
+  --blue-dark: var(--ec-ink);
+  --green: var(--ec-success);
+  --a: var(--ec-person-a);
+  --b: var(--ec-person-b);
+  --muted: var(--ec-muted);
+  --line: var(--ec-border);
+  background: var(--ec-bg);
+  color: var(--ec-ink);
+  min-height: 100vh;
+}
+.graphite.app-shell ::selection {
+  background: color-mix(in srgb, var(--ec-accent) 16%, var(--ec-inset));
+  color: var(--ec-ink);
+}
+.graphite.app-shell button:focus-visible,
+.graphite.app-shell a:focus-visible,
+.graphite.app-shell [tabindex]:focus-visible {
+  outline: 2px solid var(--ec-focus);
+  outline-offset: 3px;
+}
+.graphite.app-shell .sidebar {
+  width: 202px;
+  background: var(--ec-bg);
+  border-right: 1px solid var(--ec-border);
+  padding: 23px 13px 12px;
+  box-shadow: none;
+  scrollbar-color: var(--ec-border) transparent;
+}
+.graphite.app-shell .sidebar > .brand-button {
+  margin: 0 8px 24px;
+}
+.graphite.app-shell .brand-light,
+.graphite.app-shell .brand-dot {
+  color: var(--ec-muted);
+}
+.graphite.app-shell .household-label {
+  margin: 0 1px 8px;
+  padding: 12px 5px;
+  font-size: 11px;
+  gap: 8px;
+  border-color: var(--ec-border);
+}
+.graphite.app-shell .household-label small {
+  font-size: 9px;
+  color: var(--ec-muted);
+  margin-top: 4px;
+}
+.graphite.app-shell .household-symbol {
+  width: 27px;
+  height: 27px;
+  border-radius: 4px;
+  background: var(--ec-inset);
+  border-color: var(--ec-border);
+  color: var(--ec-muted);
+}
+.graphite.app-shell .nav-group {
+  margin: 22px 0 26px;
+}
+.graphite.app-shell .nav-group > span {
+  font-size: 9px;
+  letter-spacing: 0.1px;
+  color: var(--ec-muted);
+  text-transform: none;
+  margin: 0 9px 9px;
+}
+.graphite.app-shell .nav-group > button {
+  font-size: 11px;
+  font-weight: 400;
+  gap: 10px;
+  min-height: 35px;
+  border-radius: 5px;
+  padding: 8px 9px;
+  color: var(--ec-muted);
+  margin-bottom: 3px;
+}
+.graphite.app-shell .nav-group > button svg {
+  width: 14px;
+  height: 14px;
+  color: var(--ec-muted);
+  stroke-width: 1.5;
+}
+.graphite.app-shell .nav-group > button.active {
+  background: var(--ec-inset);
+  color: var(--ec-ink);
+  box-shadow: inset 0 0 0 1px var(--ec-border);
+}
+.graphite.app-shell .nav-group > button.active svg {
+  color: var(--ec-ink);
+}
+.graphite.app-shell .nav-group > button.active i {
+  height: 4px;
+  width: 4px;
+  background: var(--ec-accent);
+}
+.graphite.app-shell .nav-group > button:hover,
+.graphite.app-shell .sidebar-link:hover {
+  background: var(--ec-surface);
+  color: var(--ec-ink);
+}
+.graphite.app-shell .local-note {
+  border-color: var(--ec-border);
+  background: var(--ec-surface);
+  border-radius: 5px;
+  margin: 0 2px 12px;
+  padding: 11px 8px;
+  gap: 7px;
+}
+.graphite.app-shell .local-note svg {
+  width: 14px;
+  color: var(--ec-muted);
+}
+.graphite.app-shell .local-note > span {
+  font-size: 9px;
+  color: var(--ec-muted);
+}
+.graphite.app-shell .local-note small {
+  font-size: 8px;
+  color: var(--ec-muted);
+  margin-top: 5px;
+}
+.graphite.app-shell .sidebar-link {
+  font-size: 10px;
+  color: var(--ec-muted);
+  padding: 8px 9px;
+  border-radius: 4px;
+}
+.graphite.app-shell .sidebar-link svg {
+  width: 14px;
+  height: 14px;
+  color: var(--ec-muted);
+}
+.graphite.app-shell .sidebar-link.active {
+  background: var(--ec-inset);
+  color: var(--ec-ink);
+}
+.graphite.app-shell .sidebar-people {
+  border-color: var(--ec-border);
+  margin-top: 15px;
+  padding-top: 15px;
+  gap: 8px;
+}
+.graphite.app-shell .sidebar-people > span {
+  font-size: 10px;
+  color: var(--ec-ink);
+}
+.graphite.app-shell .sidebar-people small {
+  font-size: 8px;
+  color: var(--ec-muted);
+  margin-top: 4px;
+}
+.graphite.app-shell .avatar {
+  border: 2px solid var(--ec-border);
+  font-weight: 500;
+}
+.graphite.app-shell .avatar.tiny {
+  height: 25px;
+  width: 25px;
+  font-size: 8px;
+}
+.graphite.app-shell .exit-btn {
+  color: var(--ec-muted);
+}
+.graphite.app-shell .app-content {
+  margin-left: 202px;
+  background: var(--ec-surface);
+  min-height: 100vh;
+}
+.graphite.app-shell .app-topbar {
+  height: 52px;
+  background: var(--ec-bg);
+  border-bottom: 1px solid var(--ec-border);
+  padding: 0 28px;
+  gap: 15px;
+}
+.graphite.app-shell .breadcrumbs {
+  font-size: 10px;
+  color: var(--ec-muted);
+  gap: 10px;
+}
+.graphite.app-shell .breadcrumbs svg {
+  color: var(--ec-muted);
+}
+.graphite.app-shell .breadcrumbs b {
+  color: var(--ec-ink);
+  font-weight: 450;
+}
+.graphite.app-shell .topbar-actions {
+  gap: 9px;
+}
+.graphite.app-shell .search-box {
+  background: var(--ec-surface);
+  border: 1px solid var(--ec-control-border);
+  border-radius: 4px;
+  padding: 6px 9px;
+  gap: 7px;
+  color: var(--ec-muted);
+}
+.graphite.app-shell .search-box input {
+  font-size: 10px;
+  color: var(--ec-ink);
+  width: 191px;
+}
+.graphite.app-shell .search-box input::placeholder {
+  color: var(--ec-muted);
+}
+.graphite.app-shell .search-box kbd {
+  font-size: 10px;
+  color: var(--ec-muted);
+}
+.graphite.app-shell .topbar-avatars {
+  padding-left: 9px;
+  border-left-color: var(--ec-border);
+  gap: 0;
+}
+.graphite.app-shell .topbar-avatars .avatar + .avatar {
+  margin-left: -6px;
+}
+.graphite.app-shell .demo-banner {
+  background: var(--ec-surface);
+  color: var(--ec-muted);
+  padding: 7px 28px;
+  font-size: 9px;
+  border-bottom: 1px solid var(--ec-border);
+  gap: 15px;
+}
+.graphite.app-shell .demo-banner > span > span {
+  background: var(--ec-accent);
+}
+.graphite.app-shell .demo-banner > button {
+  font-size: 9px;
+  color: var(--ec-ink);
+}
+.graphite.app-shell .app-main {
+  max-width: 1540px;
+  padding: 24px 28px 0;
+}
+.graphite.app-shell .page-heading {
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 0;
+}
+.graphite.app-shell .page-heading .eyebrow {
+  display: none;
+}
+.graphite.app-shell .page-heading h1 {
+  font-size: 23px;
+  color: var(--ec-ink);
+  font-weight: 500;
+  letter-spacing: -0.7px;
+  line-height: 1.3;
+}
+.graphite.app-shell .page-heading p {
+  font-size: 11px;
+  color: var(--ec-muted);
+  margin-top: 5px;
+  max-width: none;
+}
+.graphite.app-shell .page-actions {
+  gap: 8px;
+  flex-direction: row;
+  align-items: center;
+}
+.graphite.app-shell .month-picker {
+  border-color: var(--ec-control-border);
+  background: var(--ec-inset);
+  border-radius: 5px;
+  padding: 2px;
+  box-shadow: none;
+}
+.graphite.app-shell .month-picker .icon-btn {
+  width: 23px;
+  height: 28px;
+  color: var(--ec-muted);
+}
+.graphite.app-shell .month-picker label {
+  font-size: 10px;
+  color: var(--ec-ink);
+  min-width: 127px;
+  text-transform: none;
+}
+.graphite.app-shell .perspective-row {
+  margin: 17px 0 18px;
+  align-items: center;
+}
+.graphite.app-shell .perspective-tabs {
+  background: transparent;
+  padding: 0;
+  gap: 6px;
+  border-radius: 0;
+}
+.graphite.app-shell .perspective-tabs > button {
+  border: 1px solid transparent;
+  border-radius: 4px;
+  background: none;
+  color: var(--ec-muted);
+  font-size: 10px;
+  min-height: 28px;
+  padding: 5px 11px;
+  display: flex;
+  align-items: center;
+  box-shadow: none;
+}
+.graphite.app-shell .perspective-tabs > button.active {
+  background: var(--ec-inset);
+  border-color: var(--ec-border);
+  color: var(--ec-ink);
+  box-shadow: 0 1px 2px #0002;
+}
+.graphite.app-shell .perspective-tabs > button.active.person-a {
+  color: var(--ec-ink);
+}
+.graphite.app-shell .perspective-tabs > button.active.person-b {
+  color: var(--ec-ink);
+}
+.graphite.app-shell .person-dot.a,
+.graphite.app-shell .shares-cell i.a,
+.graphite.app-shell .plan-shares i.a {
+  background: var(--ec-accent);
+}
+.graphite.app-shell .person-dot.b,
+.graphite.app-shell .shares-cell i.b,
+.graphite.app-shell .plan-shares i.b {
+  background: var(--ec-accent);
+}
+.graphite.app-shell .save-indicator {
+  font-size: 9px;
+  color: var(--ec-muted);
+}
+.graphite.app-shell .save-indicator > span {
+  background: var(--ec-accent);
+}
+.graphite.app-shell .view-content {
+  animation: none;
+}
+.graphite.app-shell .section-title {
+  margin-bottom: 18px;
+}
+.graphite.app-shell .section-title h2 {
+  font-size: 16px;
+  color: var(--ec-ink);
+  letter-spacing: -0.3px;
+}
+.graphite.app-shell .section-title p {
+  font-size: 11px;
+  color: var(--ec-muted);
+}
+.graphite.app-shell .eyebrow,
+.graphite.app-shell .muted {
+  color: var(--ec-muted);
+}
+.graphite.app-shell .text-action,
+.graphite.app-shell .end-link {
+  color: var(--ec-muted);
+  font-size: 11px;
+}
+.graphite.app-shell .end-link {
+  border-top-color: var(--ec-border);
+}
+.graphite.app-shell .positive {
+  color: var(--ec-success) !important;
+}
+.graphite.app-shell .overdue {
+  color: var(--ec-muted) !important;
+}
+.graphite.app-shell .empty {
+  padding: 30px 16px;
+  color: var(--ec-muted);
+}
+.graphite.app-shell .empty-icon {
+  height: 40px;
+  width: 40px;
+  border-radius: 6px;
+  background: var(--ec-inset);
+  color: var(--ec-muted);
+}
+.graphite.app-shell .empty h3 {
+  color: var(--ec-ink);
+  font-size: 13px;
+  font-weight: 500;
+}
+.graphite.app-shell .empty p {
+  font-size: 11px;
+  color: var(--ec-muted);
+}
+.graphite.app-shell .category-icon {
+  width: 27px;
+  height: 27px;
+  background: var(--ec-inset) !important;
+  border: 1px solid var(--ec-border) !important;
+  color: var(--ec-muted) !important;
+  border-radius: 4px;
+}
+.graphite.app-shell .category-icon svg {
+  width: 14px;
+  height: 14px;
+}
+.graphite.app-shell .progress {
+  background: var(--ec-inset);
+  height: 5px;
+  border-radius: 3px;
+}
+.graphite.app-shell .stat > span {
+  font-size: 10px;
+  color: var(--ec-muted);
+}
+.graphite.app-shell .stat > strong {
+  font-size: 25px;
+  color: var(--ec-ink);
+  font-weight: 450;
+}
+.graphite.app-shell .stat > small {
+  font-size: 10px;
+  color: var(--ec-muted);
+}
+.graphite.app-shell .table-panel {
+  padding: 0;
+}
+.graphite.app-shell table {
+  font-size: 11px;
+  color: var(--ec-muted);
+}
+.graphite.app-shell th {
+  background: var(--ec-surface);
+  border-color: var(--ec-border);
+  font-size: 10px;
+  color: var(--ec-muted);
+  font-weight: 450;
+  padding: 12px 17px;
+}
+.graphite.app-shell td {
+  border-color: var(--ec-border);
+  font-size: 11px;
+  color: var(--ec-muted);
+  padding: 14px 17px;
+}
+.graphite.app-shell td strong,
+.graphite.app-shell .cell-title > span > strong {
+  font-size: 11px;
+  color: var(--ec-ink);
+  font-weight: 450;
+}
+.graphite.app-shell td small,
+.graphite.app-shell .cell-title small,
+.graphite.app-shell .amount-cell > small {
+  color: var(--ec-muted);
+  font-size: 10px;
+}
+.graphite.app-shell .amount-cell {
+  color: var(--ec-ink);
+  font-weight: 450;
+}
+.graphite.app-shell .person-inline {
+  font-size: 10px;
+  color: var(--ec-ink);
+}
+.graphite.app-shell .row-actions .btn {
+  font-size: 10px;
+  min-height: 28px;
+  padding: 5px 9px;
+}
+.graphite.app-shell .row-actions .icon-btn {
+  color: var(--ec-muted);
+}
+.graphite.app-shell .shares-cell > span {
+  font-size: 10px;
+  color: var(--ec-ink);
+}
+.graphite.app-shell .shares-cell b {
+  color: var(--ec-ink);
+}
+.graphite.app-shell .payment-detail-button > small {
+  font-size: 10px;
+  color: var(--ec-muted);
+}
+.graphite.app-shell .filter-bar > span {
+  font-size: 10px;
+  color: var(--ec-muted);
+}
+.graphite.app-shell .day-heading > span {
+  background: var(--ec-inset);
+  border-color: var(--ec-border);
+  color: var(--ec-ink);
+  border-radius: 4px;
+}
+.graphite.app-shell .day-heading > div > strong {
+  color: var(--ec-ink);
+}
+.graphite.app-shell .day-heading small {
+  color: var(--ec-muted);
+}
+.graphite.app-shell .day-heading > i {
+  background: var(--ec-inset);
+}
+.graphite.app-shell .member-heading > div > span {
+  color: var(--ec-ink);
+}
+.graphite.app-shell .member-heading strong {
+  color: var(--ec-ink);
+}
+.graphite.app-shell .member-heading > svg {
+  color: var(--ec-muted);
+}
+.graphite.app-shell .card-tabs > button {
+  background: var(--ec-inset);
+  color: var(--ec-muted);
+  border-color: var(--ec-border);
+  border-radius: 4px;
+  font-size: 11px;
+}
+.graphite.app-shell .card-tabs > button.active {
+  background: var(--ec-inset);
+  border-color: var(--ec-control-border);
+  color: var(--ec-ink);
+}
+.graphite.app-shell .card-tabs > button small {
+  color: var(--ec-muted);
+}
+.graphite.app-shell .bank-card {
+  background: linear-gradient(125deg, #33352f, #242623 70%, #31342d);
+  border-color: #55594a;
+  box-shadow: none;
+  border-radius: 9px;
+  color: #dbdbdb;
+}
+.graphite.app-shell .bank-card-top > span > span,
+.graphite.app-shell .bank-card-name {
+  color: #bebebe;
+}
+.graphite.app-shell .bank-card-bottom small {
+  color: #aeaeae;
+}
+.graphite.app-shell .card-chip {
+  background: linear-gradient(130deg, #b3b8a4, #8b937e);
+  border-color: #a4af8f;
+  box-shadow: none;
+}
+.graphite.app-shell .card-chip i {
+  border-color: #747d65;
+}
+.graphite.app-shell .card-chip:before,
+.graphite.app-shell .card-chip:after {
+  background: #737d62;
+}
+.graphite.app-shell .card-orbit {
+  border-color: #b6c09817;
+}
+.graphite.app-shell .card-orbit.second {
+  border-color: #b6c09806;
+}
+.graphite.app-shell .card-limit > div:last-child,
+.graphite.app-shell .card-dates {
+  color: var(--ec-muted);
+}
+.graphite.app-shell .card-limit b,
+.graphite.app-shell .card-dates strong {
+  color: var(--ec-ink);
+}
+.graphite.app-shell .statement-amount {
+  color: var(--ec-ink);
+}
+.graphite.app-shell .cards-layout .muted {
+  color: var(--ec-muted);
+}
+.graphite.app-shell .future-invoices > div {
+  background: var(--ec-inset);
+  border-color: var(--ec-border);
+  border-radius: 5px;
+}
+.graphite.app-shell .future-invoices > div.selected {
+  background: var(--ec-inset);
+  border-color: var(--ec-control-border);
+}
+.graphite.app-shell .future-invoices small,
+.graphite.app-shell .future-invoices > div > span {
+  color: var(--ec-muted);
+}
+.graphite.app-shell .future-invoices strong {
+  color: var(--ec-ink);
+}
+.graphite.app-shell .note {
+  color: var(--ec-muted);
+  font-size: 11px;
+}
+.graphite.app-shell .home-big-value,
+.graphite.app-shell .home-category-row strong,
+.graphite.app-shell .home-bill-row > b {
+  color: var(--ec-ink);
+}
+.graphite.app-shell .home-big-value small,
+.graphite.app-shell .home-category-row > span:nth-child(2),
+.graphite.app-shell .home-bill-row small {
+  color: var(--ec-muted);
+}
+.graphite.app-shell .home-meter-label,
+.graphite.app-shell .home-meter-label strong {
+  color: var(--ec-ink);
+}
+.graphite.app-shell .home-category-row,
+.graphite.app-shell .home-bill-row {
+  border-color: var(--ec-border);
+}
+.graphite.app-shell .home-bill-row strong {
+  color: var(--ec-ink);
+}
+.graphite.app-shell .target-marker {
+  background: var(--ec-accent);
+}
+.graphite.app-shell .goal-icon {
+  background: var(--ec-inset);
+  color: var(--ec-ink);
+  border-radius: 7px;
+}
+.graphite.app-shell .goals-grid h3,
+.graphite.app-shell .goal-card-value {
+  color: var(--ec-ink);
+}
+.graphite.app-shell .goal-card-value small {
+  color: var(--ec-muted);
+}
+.graphite.app-shell .goal-plan,
+.graphite.app-shell .plan-shares > span {
+  color: var(--ec-muted);
+}
+.graphite.app-shell .goal-plan strong,
+.graphite.app-shell .plan-shares b {
+  color: var(--ec-ink);
+}
+.graphite.app-shell .plan-shares {
+  border-color: var(--ec-border);
+}
+.graphite.app-shell .future-purchase-list strong,
+.graphite.app-shell .project-rows strong,
+.graphite.app-shell .transfer-list strong,
+.graphite.app-shell .contribution-list strong {
+  color: var(--ec-ink);
+}
+.graphite.app-shell .future-purchase-list small,
+.graphite.app-shell .project-rows small,
+.graphite.app-shell .transfer-list small,
+.graphite.app-shell .contribution-list small {
+  color: var(--ec-muted);
+}
+.graphite.app-shell .future-purchase-list b,
+.graphite.app-shell .project-rows b,
+.graphite.app-shell .transfer-list b,
+.graphite.app-shell .contribution-list b {
+  color: var(--ec-ink);
+}
+.graphite.app-shell .future-purchase-list > div,
+.graphite.app-shell .project-rows > div,
+.graphite.app-shell .transfer-list > div,
+.graphite.app-shell .contribution-list > div {
+  border-color: var(--ec-border);
+}
+.graphite.app-shell .settings-people > div {
+  color: var(--ec-ink);
+}
+.graphite.app-shell .settings-opening {
+  color: var(--ec-ink);
+}
+.graphite.app-shell .settings-motion {
+  color: var(--ec-muted);
+}
+.graphite.app-shell .settings-grid .panel > p,
+.graphite.app-shell .view-content > .panel > p {
+  font-size: 12px;
+  color: var(--ec-muted);
+}
+.graphite.app-shell .flow-totals {
+  color: var(--ec-muted);
+}
+.graphite.app-shell .flow-totals b {
+  color: var(--ec-ink);
+}
+.graphite.app-shell .flow-chart line {
+  stroke: var(--ec-on-action);
+}
+.graphite.app-shell .flow-chart polyline {
+  stroke: var(--ec-ink);
+}
+.graphite.app-shell .flow-chart text {
+  fill: var(--ec-muted);
+}
+.graphite.app-shell .flow-chart polygon {
+  fill: #a7bb7f0d;
+}
+.graphite.app-shell .error-banner {
+  background: color-mix(in srgb, var(--ec-danger) 13%, var(--ec-surface));
+  border-color: var(--ec-control-border);
+  color: var(--ec-danger);
+}
+.graphite.app-shell .app-footer {
+  padding: 20px 0 23px;
+  color: var(--ec-muted);
+  font-size: 9px;
+  margin-top: 3px;
+  border-top: 1px solid var(--ec-border);
+}
+.graphite.app-shell .app-footer .brand {
+  font-size: 12px;
+  color: var(--ec-muted);
+  letter-spacing: -0.4px;
+  gap: 7px;
+}
+.graphite.app-shell .app-footer .brand-mark {
+  height: 17px;
+  width: 17px;
+  background: var(--ec-accent);
+  color: var(--ec-on-action);
+  border-radius: 3px;
+}
+.graphite.app-shell .app-footer .brand-mark svg {
+  width: 12px;
+}
+.graphite.app-shell .app-footer button {
+  font-size: 9px;
+  color: var(--ec-muted);
+}
+/* Overview composition */
+.dash-chart-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+.cash-panel {
+  background: var(--ec-surface);
+  border: 1px solid var(--ec-border);
+  border-radius: 6px;
+  padding: 17px 20px 11px;
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+}
+.cash-panel > header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 26px;
+  margin-bottom: 17px;
+  gap: 15px;
+}
+.cash-panel > header > span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 11px;
+  color: var(--ec-muted);
+}
+.cash-panel > header > span > svg {
+  color: var(--ec-muted);
+  width: 13px;
+  height: 13px;
+}
+.chart-value {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  position: relative;
+  z-index: 1;
+  pointer-events: none;
+}
+.chart-value > span:first-child {
+  font-size: 31px;
+  letter-spacing: -1.1px;
+  color: var(--ec-ink);
+  font-weight: 500;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+}
+.chart-unit {
+  font-size: 9px;
+  color: var(--ec-muted);
+}
+.chart-description {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 9px;
+  color: var(--ec-ink);
+  margin-top: 7px;
+  position: relative;
+  z-index: 1;
+  pointer-events: none;
+}
+.chart-description > span:last-child {
+  font-size: 9px;
+  color: var(--ec-muted);
+  margin-left: 9px;
+}
+.income-dot,
+.expense-dot {
+  height: 4px;
+  width: 4px;
+  display: inline-block;
+  flex-shrink: 0;
+  background: var(--ec-success);
+  border-radius: 50%;
+}
+.expense-dot {
+  background: var(--ec-danger);
+}
+.trend-chart {
+  position: relative;
+  height: 119px;
+  margin-top: -4px;
+  cursor: crosshair;
+  outline-offset: 1px;
+  color: var(--ec-muted);
+}
+.trend-chart.expense {
+  color: var(--ec-danger);
+}
+.trend-chart > svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 95px;
+  overflow: visible;
+}
+.trend-grid {
+  stroke: #ffffff05;
+  stroke-width: 1;
+}
+.trend-cursor {
+  stroke: var(--ec-muted);
+  stroke-width: 0.65;
+  stroke-dasharray: 3 4;
+}
+.trend-axis {
+  position: absolute;
+  bottom: 0;
+  left: 7px;
+  right: 7px;
+  display: flex;
+  justify-content: space-between;
+  color: var(--ec-muted);
+  font-size: 8px;
+}
+.trend-tooltip {
+  position: absolute;
+  transform: translate(-50%, -20%);
+  top: 18px;
+  background: #2a2a26eb;
+  border: 1px solid var(--ec-control-border);
+  box-shadow: 0 4px 14px #0003;
+  border-radius: 4px;
+  padding: 7px 9px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  pointer-events: none;
+  z-index: 3;
+  white-space: nowrap;
+}
+.trend-tooltip small {
+  font-size: 8px;
+  color: var(--ec-muted);
+}
+.trend-tooltip strong {
+  font-size: 11px;
+  font-weight: 450;
+  color: var(--ec-ink);
+}
+.calendar-panel {
+  background: var(--ec-surface);
+  border: 1px solid var(--ec-border);
+  border-radius: 6px;
+  min-width: 0;
+  overflow: hidden;
+}
+.dash-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 17px;
+  gap: 15px;
+  border-bottom: 1px solid var(--ec-border);
+}
+.dash-section-header > div {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+}
+.dash-section-header h2 {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--ec-ink);
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  white-space: nowrap;
+}
+.dash-section-header h2 svg {
+  color: var(--ec-muted);
+}
+.dash-section-header > div > span {
+  font-size: 9px;
+  color: var(--ec-muted);
+}
+.subtle-filter {
+  background: var(--ec-inset);
+  border: 1px solid var(--ec-border);
+  border-radius: 4px;
+  font-size: 9px;
+  padding: 7px 9px;
+  color: var(--ec-muted);
+  min-height: 29px;
+}
+.subtle-filter:hover,
+.subtle-filter.selected {
+  background: var(--ec-inset);
+  color: var(--ec-ink);
+  border-color: var(--ec-control-border);
+}
+.graphite.app-shell .dash-section-header .btn {
+  font-size: 9px;
+  min-height: 29px;
+  padding: 6px 5px;
+}
+.calendar-scroll {
+  overflow-x: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--ec-border) transparent;
+}
+.bills-calendar {
+  min-width: 800px;
+  padding: 0 17px 8px;
+}
+.calendar-day-row {
+  display: flex;
+  align-items: center;
+  min-height: 38px;
+}
+.calendar-day-row > span {
+  width: 160px;
+  flex-shrink: 0;
+  font-size: 9px;
+  color: var(--ec-muted);
+}
+.calendar-day-row > div {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(var(--days), 1fr);
+  min-width: 0;
+}
+.calendar-day-row > div > span {
+  text-align: center;
+  font-size: 8px;
+  color: var(--ec-muted);
+}
+.calendar-day-row > div > span.today {
+  color: var(--ec-ink);
+  font-weight: 600;
+  position: relative;
+}
+.calendar-day-row > div > span.today:after {
+  content: '';
+  position: absolute;
+  bottom: -6px;
+  left: 50%;
+  height: 2px;
+  width: 8px;
+  background: var(--ec-accent);
+  transform: translateX(-50%);
+  border-radius: 2px;
+}
+.calendar-bill {
+  display: flex;
+  min-height: 37px;
+  align-items: center;
+  gap: 0;
+}
+.calendar-bill-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 160px;
+  flex-shrink: 0;
+  padding-right: 12px;
+  min-width: 0;
+}
+.calendar-bill-label > span:last-child {
+  font-size: 10px;
+  color: var(--ec-ink);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.graphite.app-shell .calendar-bill-label .category-icon {
+  width: 19px;
+  height: 19px;
+  border-color: transparent !important;
+  background: transparent !important;
+  color: var(--ec-muted) !important;
+}
+.graphite.app-shell .calendar-bill-label .category-icon svg {
+  width: 12px;
+  height: 12px;
+}
+.calendar-track {
+  flex: 1;
+  position: relative;
+  align-self: stretch;
+  background: repeating-linear-gradient(
+    to right,
+    transparent 0,
+    transparent calc(100% / var(--days) - 1px),
+    #ffffff03 calc(100% / var(--days) - 1px),
+    #ffffff03 calc(100% / var(--days))
+  );
+  min-width: 0;
+}
+.calendar-due-point {
+  position: absolute;
+  top: 17px;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: var(--ec-accent);
+  z-index: 2;
+  transform: translateX(-50%);
+}
+.calendar-payment {
+  position: absolute;
+  top: 4px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--ec-inset);
+  border: 1px solid var(--ec-border);
+  border-radius: 4px;
+  min-height: 27px;
+  padding: 4px 8px 4px 11px;
+  color: var(--ec-ink);
+  white-space: nowrap;
+  transition:
+    background 0.2s,
+    border-color 0.2s,
+    transform 0.2s;
+  max-width: 220px;
+}
+.calendar-payment:hover {
+  background: var(--ec-inset);
+  border-color: var(--ec-control-border);
+  transform: translateY(-1px);
+  z-index: 5;
+}
+.calendar-payment > span:first-child {
+  font-size: 9px;
+  letter-spacing: 0.05px;
+}
+.calendar-avatars {
+  display: flex;
+  margin-left: 6px;
+  padding-left: 2px;
+}
+.graphite.app-shell .calendar-avatars .avatar {
+  width: 18px;
+  height: 18px;
+  border-width: 1.5px;
+  border-color: var(--ec-border);
+  font-size: 6px;
+}
+.calendar-avatars .avatar + .avatar {
+  margin-left: -5px;
+}
+.calendar-status {
+  font-size: 8px;
+  color: var(--ec-muted);
+  border-left: 1px solid var(--ec-control-border);
+  padding-left: 7px;
+}
+.calendar-payment.cleared {
+  background: color-mix(in srgb, var(--ec-success) 13%, var(--ec-surface));
+  border-color: var(--ec-control-border);
+}
+.calendar-payment.cleared .calendar-status {
+  color: var(--ec-success);
+}
+.calendar-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 17px;
+  border-top: 1px solid var(--ec-border);
+  font-size: 9px;
+  color: var(--ec-muted);
+  gap: 15px;
+}
+.calendar-footer > span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.calendar-footer i {
+  width: 3px;
+  height: 3px;
+  background: var(--ec-accent);
+  border-radius: 50%;
+}
+.calendar-legend {
+  font-size: 8px;
+  color: var(--ec-muted);
+  margin-left: 12px;
+}
+.calendar-footer > button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  background: none;
+  padding: 2px;
+  font-size: 9px;
+  color: var(--ec-ink);
+}
+.graphite.app-shell .settlement {
+  margin: 0;
+  border: 1px solid var(--ec-border);
+  background: var(--ec-inset);
+  border-radius: 5px;
+  padding: 11px 14px;
+  gap: 11px;
+  flex-wrap: nowrap;
+}
+.graphite.app-shell .settlement-icon {
+  width: 28px;
+  height: 28px;
+  background: var(--ec-inset);
+  color: var(--ec-muted);
+  border-radius: 5px;
+}
+.graphite.app-shell .settlement small {
+  font-size: 8px;
+  letter-spacing: 0.4px;
+  color: var(--ec-muted);
+  margin: 0 0 4px;
+}
+.graphite.app-shell .settlement strong {
+  font-size: 11px;
+  color: var(--ec-ink);
+  font-weight: 400;
+}
+.graphite.app-shell .settlement strong > b {
+  color: var(--ec-ink);
+  font-weight: 550;
+}
+.graphite.app-shell .settlement .btn {
+  background: var(--ec-inset);
+  color: var(--ec-ink);
+  border: 1px solid var(--ec-control-border);
+  font-size: 9px;
+  min-height: 28px;
+  padding: 6px 10px;
+  width: auto;
+  margin: 0;
+  justify-content: center;
+}
+.graphite.app-shell .settlement.settled {
+  background: color-mix(in srgb, var(--ec-success) 13%, var(--ec-surface));
+  border-color: var(--ec-border);
+}
+.graphite.app-shell .settled .settlement-icon {
+  background: color-mix(in srgb, var(--ec-success) 13%, var(--ec-surface));
+  color: var(--ec-success);
+}
+.graphite.app-shell .settled strong {
+  color: var(--ec-success);
+}
+.plan-summary {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border: 1px solid var(--ec-border);
+  border-radius: 5px;
+  background: var(--ec-surface);
+  overflow: hidden;
+}
+.plan-summary > button {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  text-align: left;
+  background: none;
+  padding: 17px;
+  border-right: 1px solid var(--ec-border);
+  color: var(--ec-muted);
+  min-width: 0;
+}
+.plan-summary > button:last-child {
+  border-right: 0;
+}
+.plan-summary > button:is(:hover, :focus-visible) {
+  background: var(--ec-inset);
+}
+
+.graphite.app-shell .plan-summary > button:focus-visible {
+  outline-offset: -3px;
+}
+.plan-summary > button > span {
+  flex: 1;
+  color: var(--ec-ink);
+  font-size: 10px;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.plan-summary small {
+  display: block;
+  font-size: 9px;
+  color: var(--ec-muted);
+  margin-top: 5px;
+  white-space: nowrap;
+}
+.plan-summary .progress {
+  width: 55px;
+  flex-shrink: 0;
+}
+.dash-setup {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  border: 1px solid var(--ec-control-border);
+  background: var(--ec-inset);
+  padding: 15px;
+  border-radius: 5px;
+  color: var(--ec-ink);
+}
+.dash-setup > span {
+  flex: 1;
+  font-size: 11px;
+}
+/* Native dialogs belong to the same product surface. */
+.em-comum-ui .modal {
+  background: var(--ec-surface);
+  color: var(--ec-ink);
+  border: 1px solid var(--ec-control-border);
+  border-radius: 14px;
+  box-shadow: 0 20px 80px #0008;
+  color-scheme: inherit;
+  scrollbar-color: var(--ec-control-border) transparent;
+}
+.em-comum-ui .modal::backdrop {
+  background: #0009;
+  backdrop-filter: blur(4px);
+}
+.em-comum-ui .modal-top {
+  border-color: var(--ec-border);
+  padding: 25px;
+}
+.em-comum-ui .modal-top .eyebrow {
+  color: var(--ec-accent);
+  font-size: 8px;
+}
+.em-comum-ui .modal-top h2 {
+  color: var(--ec-ink);
+  font-size: 23px;
+  letter-spacing: -0.7px;
+}
+.em-comum-ui .modal-top p {
+  color: var(--ec-muted);
+  font-size: 12px;
+}
+.em-comum-ui .field > span:first-child {
+  color: var(--ec-muted);
+  font-size: 12px;
+}
+.em-comum-ui .field > small {
+  color: var(--ec-muted);
+  font-size: 10px;
+}
+.em-comum-ui .form-actions {
+  border-color: var(--ec-border);
+}
+.em-comum-ui .form-error {
+  background: color-mix(in srgb, var(--ec-danger) 13%, var(--ec-surface));
+  border-color: var(--ec-control-border);
+  color: var(--ec-danger);
+}
+.em-comum-ui .confirm-content > p,
+.em-comum-ui .restore-content p {
+  color: var(--ec-muted);
+}
+.em-comum-ui .quick-actions > button {
+  background: none;
+  border-color: var(--ec-border);
+}
+.em-comum-ui .quick-actions > button:hover {
+  background: var(--ec-inset);
+}
+.em-comum-ui .quick-actions > button > span {
+  background: color-mix(in srgb, var(--ec-accent) 16%, var(--ec-inset));
+  color: var(--ec-ink);
+  border-radius: 5px;
+}
+.em-comum-ui .quick-actions strong {
+  color: var(--ec-ink);
+}
+.em-comum-ui .quick-actions small {
+  color: var(--ec-ink);
+}
+.em-comum-ui .detail-shares {
+  background: var(--ec-inset);
+  border-radius: 5px;
+}
+.em-comum-ui .detail-shares > span {
+  color: var(--ec-ink);
+}
+.em-comum-ui .detail-shares strong,
+.em-comum-ui .detail-payment strong {
+  color: var(--ec-ink);
+}
+.em-comum-ui .detail-payment small {
+  color: var(--ec-ink);
+}
+.em-comum-ui .detail-payment {
+  border-color: var(--ec-control-border);
+}
+html[data-surface='app'] .toast {
+  background: var(--ec-inset);
+  color: var(--ec-ink);
+  border-color: var(--ec-control-border);
+  border-radius: 6px;
+  font-size: 11px;
+  box-shadow: 0 6px 30px #0004;
+  left: calc(50% + 101px);
+}
+html[data-surface='app'] .toast-check {
+  background: color-mix(in srgb, var(--ec-accent) 16%, var(--ec-inset));
+  color: var(--ec-ink);
+}
+@media (min-width: 1600px) {
+  .graphite.app-shell .app-main {
+    padding: 29px 36px 0;
+  }
+  .graphite.app-shell .app-topbar {
+    padding-inline: 36px;
+  }
+  .cash-panel {
+    padding: 20px 23px 14px;
+  }
+  .chart-value > span:first-child {
+    font-size: 36px;
+  }
+  .trend-chart {
+    height: 136px;
+  }
+  .trend-chart > svg {
+    height: 112px;
+  }
+  .calendar-bill {
+    min-height: 41px;
+  }
+  .calendar-payment {
+    top: 6px;
+  }
+  .calendar-due-point {
+    top: 19px;
+  }
+}
+@media (max-width: 1180px) {
+  .graphite.app-shell .sidebar {
+    width: 185px;
+  }
+  .graphite.app-shell .app-content {
+    margin-left: 185px;
+  }
+  .graphite.app-shell .app-main {
+    padding: 22px 22px 0;
+  }
+  .graphite.app-shell .app-topbar {
+    padding-inline: 22px;
+  }
+  .graphite.app-shell .demo-banner {
+    padding-inline: 22px;
+  }
+  .graphite.app-shell .sidebar .brand {
+    font-size: 17px;
+  }
+  .graphite.app-shell .search-box input {
+    width: 145px;
+  }
+  .calendar-legend {
+    display: none;
+  }
+  .dash-section-header > div > span {
+    display: none;
+  }
+  .cash-panel {
+    padding: 15px 16px 10px;
+  }
+  .chart-value > span:first-child {
+    font-size: 28px;
+  }
+  .chart-description {
+    font-size: 8px;
+  }
+  .chart-description > span:last-child {
+    font-size: 8px;
+    margin-left: 4px;
+  }
+  .calendar-day-row > span,
+  .calendar-bill-label {
+    width: 145px;
+  }
+  .bills-calendar {
+    min-width: 770px;
+  }
+  .plan-summary > button {
+    padding: 17px 12px;
+    gap: 9px;
+  }
+  .plan-summary .progress {
+    display: none;
+  }
+}
+@media (max-width: 900px) {
+  .graphite.app-shell .sidebar {
+    width: 174px;
+    padding-inline: 10px;
+  }
+  .graphite.app-shell .sidebar .brand {
+    font-size: 16px;
+    gap: 7px;
+  }
+  .graphite.app-shell .brand-mark {
+    width: 24px;
+    height: 24px;
+  }
+  .graphite.app-shell .brand-mark svg {
+    width: 16px;
+  }
+  .graphite.app-shell .app-content {
+    margin-left: 174px;
+  }
+  .graphite.app-shell .app-main {
+    padding-inline: 18px;
+  }
+  .graphite.app-shell .app-topbar {
+    padding-inline: 18px;
+  }
+  .graphite.app-shell .nav-group > button {
+    font-size: 10px;
+    gap: 9px;
+  }
+  .graphite.app-shell .household-label {
+    font-size: 10px;
+    gap: 7px;
+  }
+  .graphite.app-shell .local-note > span {
+    font-size: 8px;
+  }
+  .graphite.app-shell .local-note small {
+    font-size: 7px;
+  }
+  .graphite.app-shell .sidebar-link {
+    font-size: 9px;
+  }
+  .graphite.app-shell .sidebar-people > span {
+    font-size: 9px;
+  }
+  .graphite.app-shell .sidebar-people small {
+    font-size: 7px;
+  }
+  .graphite.app-shell .search-box input {
+    width: 135px;
+    font-size: 9px;
+  }
+  .graphite.app-shell .breadcrumbs {
+    font-size: 9px;
+    gap: 7px;
+  }
+  .graphite.app-shell .demo-banner {
+    padding-inline: 18px;
+    font-size: 8px;
+  }
+  .graphite.app-shell .demo-banner > button {
+    font-size: 8px;
+  }
+  .graphite.app-shell .page-heading h1 {
+    font-size: 21px;
+  }
+  .graphite.app-shell .page-heading p {
+    font-size: 10px;
+    max-width: 260px;
+  }
+  .graphite.app-shell .page-actions {
+    gap: 7px;
+  }
+  .graphite.app-shell .month-picker label {
+    font-size: 9px;
+    min-width: 100px;
+  }
+  .graphite.app-shell .month-picker .icon-btn {
+    width: 18px;
+    height: 25px;
+  }
+  .graphite.app-shell .btn {
+    font-size: 9px;
+    min-height: 30px;
+    padding: 7px 9px;
+  }
+  .graphite.app-shell .page-actions .btn {
+    min-width: 31px;
+    font-size: 9px;
+  }
+  .cash-panel > header > span {
+    font-size: 10px;
+  }
+  .cash-panel {
+    padding: 14px 13px 9px;
+  }
+  .chart-value > span:first-child {
+    font-size: 25px;
+  }
+  .chart-unit {
+    font-size: 8px;
+  }
+  .chart-description {
+    font-size: 8px;
+    gap: 4px;
+  }
+  .chart-description > span:last-child {
+    display: none;
+  }
+  .dash-chart-grid {
+    gap: 12px;
+  }
+  .trend-chart {
+    height: 107px;
+    margin-top: 6px;
+  }
+  .trend-chart > svg {
+    height: 86px;
+  }
+  .dash-section-header {
+    padding: 12px 14px;
+    gap: 10px;
+  }
+  .dash-section-header h2 {
+    font-size: 10px;
+  }
+  .subtle-filter {
+    font-size: 8px;
+    padding: 6px 7px;
+    min-height: 26px;
+  }
+  .graphite.app-shell .dash-section-header .btn {
+    font-size: 8px;
+    gap: 4px;
+    padding-inline: 3px;
+  }
+  .dash-section-header > div {
+    gap: 8px;
+  }
+  .bills-calendar {
+    padding-inline: 14px;
+    min-width: 750px;
+  }
+  .graphite.app-shell .settlement strong {
+    font-size: 10px;
+  }
+  .graphite.app-shell .settlement small {
+    font-size: 7px;
+  }
+  .graphite.app-shell .settlement .btn {
+    font-size: 8px;
+    padding-inline: 8px;
+  }
+  .plan-summary > button > span {
+    font-size: 9px;
+  }
+  .plan-summary small {
+    font-size: 8px;
+  }
+  .plan-summary > button {
+    gap: 7px;
+  }
+  .plan-summary > button > svg {
+    width: 13px;
+  }
+  .graphite.app-shell .app-footer {
+    font-size: 8px;
+  }
+  .graphite.app-shell .app-footer button {
+    font-size: 8px;
+  }
+}
+@media (max-width: 700px) {
+  .graphite.app-shell .sidebar {
+    width: 232px;
+    padding: 23px 14px 18px;
+    background: var(--ec-bg);
+  }
+  .graphite.app-shell .sidebar .brand {
+    font-size: 21px;
+    gap: 10px;
+  }
+  .graphite.app-shell .sidebar .brand-mark {
+    width: 29px;
+    height: 29px;
+  }
+  .graphite.app-shell .sidebar .brand-mark svg {
+    width: 19px;
+  }
+  .graphite.app-shell .nav-group > button {
+    font-size: 12px;
+    min-height: 40px;
+    padding: 10px;
+    gap: 12px;
+  }
+  .graphite.app-shell .nav-group > button svg {
+    width: 16px;
+    height: 16px;
+  }
+  .graphite.app-shell .nav-group > span {
+    font-size: 10px;
+  }
+  .graphite.app-shell .household-label {
+    font-size: 12px;
+    padding-block: 14px;
+  }
+  .graphite.app-shell .household-label small {
+    font-size: 10px;
+  }
+  .graphite.app-shell .sidebar-link {
+    font-size: 11px;
+    min-height: 37px;
+  }
+  .graphite.app-shell .local-note > span {
+    font-size: 11px;
+  }
+  .graphite.app-shell .local-note small {
+    font-size: 9px;
+  }
+  .graphite.app-shell .sidebar-people > span {
+    font-size: 11px;
+  }
+  .graphite.app-shell .sidebar-people small {
+    font-size: 9px;
+  }
+  .graphite.app-shell .app-content {
+    margin-left: 0;
+  }
+  .graphite.app-shell .app-main {
+    padding: 22px 18px 85px;
+  }
+  .graphite.app-shell .app-topbar {
+    height: 53px;
+    padding-inline: 13px;
+  }
+  .graphite.app-shell .topbar-start > .icon-btn {
+    color: var(--ec-ink);
+    width: 28px;
+    height: 30px;
+  }
+  .graphite.app-shell .topbar-start {
+    gap: 5px;
+  }
+  .graphite.app-shell .breadcrumbs {
+    font-size: 9px;
+    gap: 8px;
+  }
+  .graphite.app-shell .search-box input {
+    width: 125px;
+  }
+  .graphite.app-shell .topbar-actions {
+    gap: 4px;
+  }
+  .graphite.app-shell .topbar-actions > .icon-btn {
+    width: 25px;
+    height: 30px;
+  }
+  .graphite.app-shell .topbar-actions > .icon-btn svg {
+    width: 14px;
+    height: 14px;
+  }
+  .graphite.app-shell .demo-banner {
+    font-size: 8px;
+    padding: 8px 18px;
+  }
+  .graphite.app-shell .demo-banner > button {
+    font-size: 8px;
+  }
+  .graphite.app-shell .page-heading {
+    gap: 15px;
+    align-items: center;
+  }
+  .graphite.app-shell .page-heading h1 {
+    font-size: 23px;
+  }
+  .graphite.app-shell .page-heading p {
+    font-size: 10px;
+    line-height: 1.7;
+    max-width: 280px;
+  }
+  .graphite.app-shell .page-actions {
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 7px;
+  }
+  .graphite.app-shell .month-picker label {
+    min-width: 109px;
+    font-size: 9px;
+  }
+  .graphite.app-shell .perspective-tabs > button {
+    font-size: 10px;
+    min-height: 29px;
+    padding: 6px 10px;
+    max-width: 110px;
+  }
+  .graphite.app-shell .save-indicator {
+    font-size: 8px;
+  }
+  .graphite.app-shell .perspective-row {
+    margin: 19px 0 17px;
+  }
+  .graphite.app-shell .mobile-bottom {
+    background: #171817f7;
+    border-color: var(--ec-border);
+    box-shadow: 0 -4px 18px #0003;
+    backdrop-filter: blur(12px);
+    padding: 11px 13px calc(9px + env(safe-area-inset-bottom));
+  }
+  .graphite.app-shell .mobile-bottom > button {
+    color: var(--ec-muted);
+    font-size: 9px;
+    gap: 6px;
+  }
+  .graphite.app-shell .mobile-bottom > button.active {
+    color: var(--ec-ink);
+  }
+  .graphite.app-shell .mobile-bottom > button:nth-child(4) {
+    color: var(--ec-ink);
+  }
+  .graphite.app-shell .mobile-bottom > button svg {
+    width: 18px;
+    height: 18px;
+  }
+  .graphite.app-shell .sidebar-backdrop {
+    background: #0009;
+    backdrop-filter: blur(3px);
+  }
+  .dash-chart-grid {
+    gap: 12px;
+  }
+  .cash-panel {
+    padding: 14px 14px 9px;
+  }
+  .chart-value > span:first-child {
+    font-size: 26px;
+  }
+  .chart-description {
+    font-size: 8px;
+  }
+  .graphite.app-shell .settlement {
+    padding: 12px;
+    gap: 9px;
+  }
+  .graphite.app-shell .settlement strong {
+    font-size: 11px;
+  }
+  .graphite.app-shell .settlement small {
+    font-size: 8px;
+  }
+  .graphite.app-shell .settlement .btn {
+    font-size: 9px;
+    min-height: 30px;
+  }
+  .calendar-legend {
+    display: none;
+  }
+  .graphite.app-shell .app-footer {
+    gap: 12px;
+    padding: 22px 0 4px;
+  }
+  .graphite.app-shell .app-footer .brand {
+    font-size: 11px;
+  }
+  .graphite.app-shell .app-footer > span:nth-child(2) {
+    font-size: 8px;
+  }
+  .graphite.app-shell .app-footer button {
+    font-size: 8px;
+  }
+  .graphite.app-shell .two-stats,
+  .graphite.app-shell .settings-grid,
+  .graphite.app-shell .home-layout {
+    gap: 14px;
+  }
+  .graphite.app-shell .stat > strong {
+    font-size: 25px;
+  }
+  html[data-surface='app'] .toast {
+    left: 50%;
+    bottom: 83px;
+  }
+  .dash-setup {
+    flex-wrap: wrap;
+    gap: 11px;
+  }
+  .dash-setup > span {
+    min-width: 200px;
+    font-size: 11px;
+  }
+  .dash-setup > .btn {
+    margin-left: 30px;
+  }
+}
+@media (max-width: 480px) {
+  .graphite.app-shell .app-main {
+    padding: 20px 14px 84px;
+  }
+  .graphite.app-shell .app-topbar {
+    padding-inline: 10px;
+    gap: 7px;
+  }
+  .graphite.app-shell .breadcrumbs {
+    font-size: 8px;
+    gap: 6px;
+  }
+  .graphite.app-shell .breadcrumbs > b {
+    max-width: 65px;
+  }
+  .graphite.app-shell .search-box {
+    padding: 7px;
+    gap: 5px;
+  }
+  .graphite.app-shell .search-box input {
+    width: 103px;
+    font-size: 8px;
+  }
+  .graphite.app-shell .topbar-actions {
+    gap: 2px;
+  }
+  .graphite.app-shell .topbar-actions > .icon-btn {
+    width: 23px;
+  }
+  .graphite.app-shell .topbar-actions > .icon-btn svg {
+    width: 13px;
+  }
+  .graphite.app-shell .demo-banner {
+    padding: 8px 14px;
+    font-size: 7px;
+    gap: 13px;
+  }
+  .graphite.app-shell .demo-banner > button {
+    font-size: 7px;
+  }
+  .graphite.app-shell .page-heading h1 {
+    font-size: 22px;
+  }
+  .graphite.app-shell .page-heading p {
+    font-size: 9px;
+    max-width: 190px;
+  }
+  .graphite.app-shell .page-actions {
+    gap: 7px;
+  }
+  .graphite.app-shell .month-picker label {
+    font-size: 8px;
+    min-width: 96px;
+  }
+  .graphite.app-shell .month-picker .icon-btn {
+    width: 17px;
+    height: 25px;
+  }
+  .graphite.app-shell .page-actions .btn {
+    font-size: 9px;
+    min-height: 29px;
+    padding: 6px 9px;
+  }
+  .graphite.app-shell .perspective-row {
+    margin: 18px 0 15px;
+  }
+  .graphite.app-shell .perspective-tabs {
+    gap: 3px;
+  }
+  .graphite.app-shell .perspective-tabs > button {
+    font-size: 9px;
+    min-height: 29px;
+    padding: 5px 8px;
+    max-width: 92px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .graphite.app-shell .save-indicator {
+    font-size: 7px;
+  }
+  .graphite.app-shell .save-indicator > span {
+    width: 3px;
+    height: 3px;
+  }
+  .dash-chart-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .cash-panel {
+    padding: 15px 16px 11px;
+  }
+  .cash-panel > header {
+    margin-bottom: 13px;
+    min-height: 25px;
+  }
+  .cash-panel > header > span {
+    font-size: 11px;
+  }
+  .chart-value > span:first-child {
+    font-size: 32px;
+  }
+  .chart-unit {
+    font-size: 9px;
+  }
+  .chart-description {
+    font-size: 9px;
+  }
+  .chart-description > span:last-child {
+    display: inline;
+    font-size: 8px;
+    margin-left: 5px;
+  }
+  .trend-chart {
+    height: 111px;
+    margin-top: 0;
+  }
+  .trend-chart > svg {
+    height: 90px;
+  }
+  .trend-axis {
+    font-size: 8px;
+  }
+  .chart-value {
+    gap: 9px;
+  }
+  .dash-section-header {
+    padding: 12px 13px;
+    gap: 10px;
+  }
+  .dash-section-header > div {
+    gap: 7px;
+  }
+  .dash-section-header h2 {
+    font-size: 10px;
+    gap: 6px;
+  }
+  .dash-section-header h2 svg {
+    width: 12px;
+    height: 12px;
+  }
+  .subtle-filter {
+    font-size: 8px;
+    padding: 5px 6px;
+    min-height: 26px;
+  }
+  .graphite.app-shell .calendar-panel .dash-section-header .btn {
+    font-size: 0;
+    width: 25px;
+    padding: 4px;
+    min-height: 26px;
+    gap: 0;
+  }
+  .graphite.app-shell .calendar-panel .dash-section-header .btn svg {
+    width: 14px;
+    height: 14px;
+  }
+  .bills-calendar {
+    min-width: 760px;
+    padding-inline: 13px;
+  }
+  .calendar-day-row > span,
+  .calendar-bill-label {
+    width: 143px;
+  }
+  .calendar-footer {
+    padding: 10px 13px;
+    font-size: 8px;
+    gap: 8px;
+  }
+  .calendar-footer > button {
+    font-size: 8px;
+    gap: 5px;
+  }
+  .calendar-footer > button svg {
+    width: 11px;
+  }
+  .calendar-footer > span {
+    font-size: 8px;
+    gap: 4px;
+  }
+  .graphite.app-shell .settlement {
+    flex-wrap: wrap;
+    padding: 12px;
+    gap: 9px;
+  }
+  .graphite.app-shell .settlement-icon {
+    height: 28px;
+    width: 28px;
+  }
+  .graphite.app-shell .settlement small {
+    font-size: 7px;
+  }
+  .graphite.app-shell .settlement strong {
+    font-size: 10px;
+  }
+  .graphite.app-shell .settlement .btn {
+    font-size: 9px;
+    min-height: 29px;
+    margin-left: 37px;
+    flex-basis: calc(100% - 37px);
+    justify-content: space-between;
+  }
+  .graphite.app-shell .settlement.settled .btn {
+    display: none;
+  }
+  .plan-summary {
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+  }
+  .plan-summary > button {
+    padding: 14px 15px;
+    border-right: 0;
+    border-bottom: 1px solid var(--ec-border);
+    gap: 12px;
+  }
+  .plan-summary > button:last-child {
+    border-bottom: 0;
+  }
+  .plan-summary > button > span {
+    font-size: 11px;
+  }
+  .plan-summary > button small {
+    font-size: 10px;
+  }
+  .plan-summary > button > svg {
+    width: 15px;
+  }
+  .plan-summary .progress {
+    display: block;
+    width: 60px;
+  }
+  .graphite.app-shell .panel {
+    padding: 20px;
+  }
+  .graphite.app-shell .table-panel {
+    padding: 0;
+  }
+  .graphite.app-shell .section-title {
+    gap: 14px;
+  }
+  .graphite.app-shell .section-title h2 {
+    font-size: 17px;
+  }
+  .graphite.app-shell .section-title p {
+    font-size: 11px;
+    max-width: 320px;
+  }
+  .graphite.app-shell .btn {
+    font-size: 10px;
+    min-height: 35px;
+    padding: 9px 11px;
+  }
+  .graphite.app-shell .panel-head h2 {
+    font-size: 13px;
+  }
+  .graphite.app-shell .filter-bar select {
+    font-size: 11px;
+    padding: 10px;
+  }
+  .graphite.app-shell td {
+    font-size: 12px;
+    padding: 14px;
+  }
+  .graphite.app-shell th {
+    font-size: 11px;
+  }
+  .graphite.app-shell td strong,
+  .graphite.app-shell .cell-title > span > strong {
+    font-size: 12px;
+  }
+  .graphite.app-shell .cell-title small {
+    font-size: 10px;
+  }
+  .graphite.app-shell .shares-cell > span {
+    font-size: 10px;
+  }
+  .graphite.app-shell .card-tabs > button {
+    font-size: 10px;
+  }
+  .graphite.app-shell .future-invoices strong {
+    font-size: 12px;
+  }
+  .graphite.app-shell .note {
+    font-size: 11px;
+  }
+  .graphite.app-shell .home-meter-label,
+  .graphite.app-shell .home-meter-label strong {
+    font-size: 10px;
+  }
+  .graphite.app-shell .app-footer > span:nth-child(2) {
+    display: none;
+  }
+  .graphite.app-shell .app-footer button {
+    font-size: 9px;
+  }
+  .graphite.app-shell .mobile-bottom > button {
+    font-size: 8px;
+  }
+  html[data-surface='app'] .modal-top {
+    padding: 23px;
+  }
+  html[data-surface='app'] .modal-top h2 {
+    font-size: 22px;
+  }
+  html[data-surface='app'] .modal-top p {
+    font-size: 11px;
+  }
+  html[data-surface='app'] .field > span:first-child {
+    font-size: 11px;
+  }
+  html[data-surface='app'] .toast {
+    font-size: 11px;
+  }
+}
+@media (max-width: 360px) {
+  .graphite.app-shell .search-box input {
+    width: 82px;
+  }
+  .graphite.app-shell .breadcrumbs > b {
+    max-width: 56px;
+  }
+  .graphite.app-shell .page-heading h1 {
+    font-size: 20px;
+  }
+  .graphite.app-shell .page-heading p {
+    font-size: 8px;
+    max-width: 165px;
+  }
+  .graphite.app-shell .month-picker label {
+    min-width: 84px;
+    font-size: 7px;
+  }
+  .graphite.app-shell .save-indicator {
+    font-size: 6px;
+  }
+  .chart-value > span:first-child {
+    font-size: 30px;
+  }
+  .chart-description > span:last-child {
+    font-size: 7px;
+  }
+  .dash-section-header h2 {
+    font-size: 9px;
+  }
+  .subtle-filter {
+    font-size: 7px;
+  }
+  .graphite.app-shell .settlement small {
+    font-size: 6px;
+  }
+}
+html[data-motion='reduced'] .graphite .calendar-payment:hover {
+  transform: none;
+}
+
+@media (max-width: 480px) {
+  .graphite.app-shell .calendar-scroll {
+    overflow: visible;
+  }
+  .graphite.app-shell .bills-calendar {
+    min-width: 0;
+    padding: 5px 13px 10px;
+  }
+  .calendar-day-row {
+    display: none;
+  }
+  .calendar-bill {
+    min-height: 57px;
+    border-bottom: 1px solid #ffffff05;
+  }
+  .calendar-bill-label {
+    width: 41%;
+    padding-right: 8px;
+    gap: 6px;
+  }
+  .calendar-bill-label > span:last-child {
+    font-size: 10px;
+  }
+  .calendar-track {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 4px;
+    background: none;
+    padding: 6px 0;
+  }
+  .calendar-due-point {
+    display: none;
+  }
+  .calendar-mobile-date {
+    display: block;
+    font-size: 8px;
+    color: var(--ec-muted);
+  }
+  .calendar-payment {
+    position: static;
+    max-width: 100%;
+    gap: 6px;
+    min-height: 27px;
+    padding: 4px 6px;
+    left: auto !important;
+    top: auto;
+  }
+  .calendar-payment > span:first-child {
+    font-size: 9px;
+  }
+  .calendar-status {
+    font-size: 7px;
+    padding-left: 5px;
+  }
+  .calendar-avatars {
+    margin-left: 0;
+  }
+  .graphite.app-shell .calendar-avatars .avatar {
+    width: 16px;
+    height: 16px;
+    font-size: 5px;
+  }
+}

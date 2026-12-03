@@ -1,0 +1,1070 @@
+{
+  "state": {
+    "version": 1,
+    "revision": 0,
+    "startMonth": "2025-01",
+    "generated": [
+      "2025-01",
+      "2025-02",
+      "2025-03"
+    ],
+    "household": {
+      "name": "Casa de nós",
+      "members": [
+        "Vanessa",
+        "João"
+      ],
+      "rule": {
+        "kind": "income",
+        "a": 50
+      },
+      "homeTarget": 30,
+      "opening": [
+        42000,
+        28000
+      ]
+    },
+    "incomes": [
+      {
+        "id": "5480bf83-4093-44b2-928d-5d7b05d1a735",
+        "person": "a",
+        "description": "Ordenado · Vanessa",
+        "amount": 180000,
+        "due": "2025-01-01",
+        "receivedDate": "2025-01-01",
+        "estimated": false,
+        "seriesId": "dcc19d09-0569-41ff-bb2a-5e913fd145af"
+      },
+      {
+        "id": "a3c8927b-d1f2-4db1-8be3-e872e5103927",
+        "person": "b",
+        "description": "Ordenado · João",
+        "amount": 120000,
+        "due": "2025-01-01",
+        "receivedDate": "2025-01-01",
+        "estimated": false,
+        "seriesId": "6ac46b55-eb64-4937-a03d-1a0d53300a00"
+      },
+      {
+        "id": "64e62bd7-b846-4808-99c1-3cd7dd5e9083",
+        "person": "a",
+        "description": "Ordenado · Vanessa",
+        "amount": 180000,
+        "due": "2025-02-01",
+        "estimated": false,
+        "seriesId": "dcc19d09-0569-41ff-bb2a-5e913fd145af"
+      },
+      {
+        "id": "bbb5544e-ba0b-48d1-953c-f68b94331a62",
+        "person": "b",
+        "description": "Ordenado · João",
+        "amount": 120000,
+        "due": "2025-02-01",
+        "estimated": false,
+        "seriesId": "6ac46b55-eb64-4937-a03d-1a0d53300a00"
+      },
+      {
+        "id": "b23ce737-f29a-46fb-a4e4-12ad8d52258a",
+        "person": "a",
+        "description": "Ordenado · Vanessa",
+        "amount": 180000,
+        "due": "2025-03-01",
+        "estimated": false,
+        "seriesId": "dcc19d09-0569-41ff-bb2a-5e913fd145af"
+      },
+      {
+        "id": "d6a558bf-a000-4b7c-87a1-c7607631d22a",
+        "person": "b",
+        "description": "Ordenado · João",
+        "amount": 120000,
+        "due": "2025-03-01",
+        "estimated": false,
+        "seriesId": "6ac46b55-eb64-4937-a03d-1a0d53300a00"
+      }
+    ],
+    "expenses": [
+      {
+        "id": "7a24f457-14ab-49d4-8974-c992eadd5378",
+        "description": "Renda da casa",
+        "amount": 100000,
+        "due": "2025-01-05",
+        "category": "Habitação",
+        "scope": "shared",
+        "owner": "a",
+        "rule": {
+          "kind": "income",
+          "a": 50
+        },
+        "shares": [
+          60000,
+          40000
+        ],
+        "estimated": false,
+        "seriesId": "14257ffb-8111-4e5e-b63e-48ca77e24c95"
+      },
+      {
+        "id": "34580988-c7ba-42d0-82a7-8fabbfca628b",
+        "description": "Eletricidade",
+        "amount": 6850,
+        "due": "2025-01-15",
+        "category": "Energia",
+        "scope": "shared",
+        "owner": "a",
+        "rule": {
+          "kind": "income",
+          "a": 50
+        },
+        "shares": [
+          4110,
+          2740
+        ],
+        "estimated": true,
+        "seriesId": "cba84f03-81c2-49e6-86a8-8c9e559139a8"
+      },
+      {
+        "id": "72d14c6a-27de-4249-947d-b47651b0eaa7",
+        "description": "Água",
+        "amount": 2840,
+        "due": "2025-01-18",
+        "category": "Água",
+        "scope": "shared",
+        "owner": "a",
+        "rule": {
+          "kind": "income",
+          "a": 50
+        },
+        "shares": [
+          1704,
+          1136
+        ],
+        "estimated": false,
+        "seriesId": "aec6e89a-55ad-4b6f-9b94-ef7b5c07d2bb"
+      },
+      {
+        "id": "23ab3a55-a9d2-47ee-af24-41ed6c7bd934",
+        "description": "Internet + televisão",
+        "amount": 3990,
+        "due": "2025-01-22",
+        "category": "Internet",
+        "scope": "shared",
+        "owner": "a",
+        "rule": {
+          "kind": "income",
+          "a": 50
+        },
+        "shares": [
+          2394,
+          1596
+        ],
+        "estimated": false,
+        "seriesId": "bb9d5d9f-10ef-479c-a605-43ec3a8dfa6c"
+      },
+      {
+        "id": "04cdc37b-6c41-4f42-a99f-0283c5f0476e",
+        "description": "Supermercado",
+        "amount": 28000,
+        "due": "2025-01-25",
+        "category": "Supermercado",
+        "scope": "shared",
+        "owner": "a",
+        "rule": {
+          "kind": "income",
+          "a": 50
+        },
+        "shares": [
+          16800,
+          11200
+        ],
+        "estimated": true,
+        "seriesId": "e178a7fd-ba70-4276-a0b8-822bec1df7a4"
+      },
+      {
+        "id": "daceb782-34ab-491f-b525-518d80b9a3bb",
+        "description": "Passe de transportes",
+        "amount": 4000,
+        "due": "2025-01-12",
+        "category": "Transportes",
+        "scope": "personal",
+        "owner": "a",
+        "rule": {
+          "kind": "equal",
+          "a": 50
+        },
+        "shares": [
+          4000,
+          0
+        ],
+        "estimated": false,
+        "seriesId": "95b82707-74e2-444d-92d6-0c0baf240d26"
+      },
+      {
+        "id": "cb74b3fe-281c-4380-a852-15920e494a22",
+        "description": "Máquina de café",
+        "amount": 8300,
+        "due": "2025-02-05",
+        "category": "Outros",
+        "scope": "shared",
+        "owner": "a",
+        "rule": {
+          "kind": "income",
+          "a": 50
+        },
+        "shares": [
+          4980,
+          3320
+        ],
+        "estimated": false,
+        "cardId": "5597e1b3-1166-4d18-b777-a4bceef70307",
+        "purchaseId": "df1799a4-4552-4969-a6d8-1bb43982cd44",
+        "installment": "1/3"
+      },
+      {
+        "id": "e4d1cb7f-6ba9-4a62-bdf1-eeb365bba2e0",
+        "description": "Máquina de café",
+        "amount": 8300,
+        "due": "2025-03-05",
+        "category": "Outros",
+        "scope": "shared",
+        "owner": "a",
+        "rule": {
+          "kind": "income",
+          "a": 50
+        },
+        "shares": [
+          4980,
+          3320
+        ],
+        "estimated": false,
+        "cardId": "5597e1b3-1166-4d18-b777-a4bceef70307",
+        "purchaseId": "df1799a4-4552-4969-a6d8-1bb43982cd44",
+        "installment": "2/3"
+      },
+      {
+        "id": "5e5646c2-7a5f-4898-bd07-774eee74345c",
+        "description": "Máquina de café",
+        "amount": 8300,
+        "due": "2025-04-05",
+        "category": "Outros",
+        "scope": "shared",
+        "owner": "a",
+        "rule": {
+          "kind": "income",
+          "a": 50
+        },
+        "shares": [
+          4980,
+          3320
+        ],
+        "estimated": false,
+        "cardId": "5597e1b3-1166-4d18-b777-a4bceef70307",
+        "purchaseId": "df1799a4-4552-4969-a6d8-1bb43982cd44",
+        "installment": "3/3"
+      },
+      {
+        "id": "b043fdcb-d108-49eb-9cc0-7c9a749f6ecb",
+        "description": "Projeto e medições",
+        "amount": 12500,
+        "due": "2025-01-28",
+        "category": "Obras",
+        "scope": "shared",
+        "owner": "a",
+        "rule": {
+          "kind": "income",
+          "a": 50
+        },
+        "shares": [
+          7500,
+          5000
+        ],
+        "estimated": true,
+        "projectId": "844833ab-b7f6-463c-a83a-36d3e2d321f2"
+      },
+      {
+        "id": "37c6c94a-7cc8-4558-bcfa-56dff65af91c",
+        "description": "Renda da casa",
+        "amount": 100000,
+        "due": "2025-02-05",
+        "category": "Habitação",
+        "scope": "shared",
+        "owner": "a",
+        "rule": {
+          "kind": "income",
+          "a": 50
+        },
+        "shares": [
+          60000,
+          40000
+        ],
+        "estimated": false,
+        "seriesId": "14257ffb-8111-4e5e-b63e-48ca77e24c95"
+      },
+      {
+        "id": "d9a64257-595d-43a6-9106-b9918d0fc23a",
+        "description": "Eletricidade",
+        "amount": 6850,
+        "due": "2025-02-15",
+        "category": "Energia",
+        "scope": "shared",
+        "owner": "a",
+        "rule": {
+          "kind": "income",
+          "a": 50
+        },
+        "shares": [
+          4110,
+          2740
+        ],
+        "estimated": true,
+        "seriesId": "cba84f03-81c2-49e6-86a8-8c9e559139a8"
+      },
+      {
+        "id": "dd775eb0-7b28-47d1-aea8-c2c7767e8275",
+        "description": "Água",
+        "amount": 2840,
+        "due": "2025-02-18",
+        "category": "Água",
+        "scope": "shared",
+        "owner": "a",
+        "rule": {
+          "kind": "income",
+          "a": 50
+        },
+        "shares": [
+          1704,
+          1136
+        ],
+        "estimated": false,
+        "seriesId": "aec6e89a-55ad-4b6f-9b94-ef7b5c07d2bb"
+      },
+      {
+        "id": "07178de8-0954-42f5-8140-73100ba65b5d",
+        "description": "Internet + televisão",
+        "amount": 3990,
+        "due": "2025-02-22",
+        "category": "Internet",
+        "scope": "shared",
+        "owner": "a",
+        "rule": {
+          "kind": "income",
+          "a": 50
+        },
+        "shares": [
+          2394,
+          1596
+        ],
+        "estimated": false,
+        "seriesId": "bb9d5d9f-10ef-479c-a605-43ec3a8dfa6c"
+      },
+      {
+        "id": "e59e79d1-956f-496f-8011-ecf7dda7bfaf",
+        "description": "Supermercado",
+        "amount": 28000,
+        "due": "2025-02-25",
+        "category": "Supermercado",
+        "scope": "shared",
+        "owner": "a",
+        "rule": {
+          "kind": "income",
+          "a": 50
+        },
+        "shares": [
+          16800,
+          11200
+        ],
+        "estimated": true,
+        "seriesId": "e178a7fd-ba70-4276-a0b8-822bec1df7a4"
+      },
+      {
+        "id": "9028bb94-e192-40f5-87ba-6e8aa1b5dd56",
+        "description": "Passe de transportes",
+        "amount": 4000,
+        "due": "2025-02-12",
+        "category": "Transportes",
+        "scope": "personal",
+        "owner": "a",
+        "rule": {
+          "kind": "equal",
+          "a": 50
+        },
+        "shares": [
+          4000,
+          0
+        ],
+        "estimated": false,
+        "seriesId": "95b82707-74e2-444d-92d6-0c0baf240d26"
+      },
+      {
+        "id": "a8e3684f-ac3f-4141-a7d1-0199ee834047",
+        "description": "Renda da casa",
+        "amount": 100000,
+        "due": "2025-03-05",
+        "category": "Habitação",
+        "scope": "shared",
+        "owner": "a",
+        "rule": {
+          "kind": "income",
+          "a": 50
+        },
+        "shares": [
+          60000,
+          40000
+        ],
+        "estimated": false,
+        "seriesId": "14257ffb-8111-4e5e-b63e-48ca77e24c95"
+      },
+      {
+        "id": "01e9a99c-0f97-4f10-8136-5f0d23e647fc",
+        "description": "Eletricidade",
+        "amount": 6850,
+        "due": "2025-03-15",
+        "category": "Energia",
+        "scope": "shared",
+        "owner": "a",
+        "rule": {
+          "kind": "income",
+          "a": 50
+        },
+        "shares": [
+          4110,
+          2740
+        ],
+        "estimated": true,
+        "seriesId": "cba84f03-81c2-49e6-86a8-8c9e559139a8"
+      },
+      {
+        "id": "c9a8fd9b-4435-451f-ad68-77c8b218c8a3",
+        "description": "Água",
+        "amount": 2840,
+        "due": "2025-03-18",
+        "category": "Água",
+        "scope": "shared",
+        "owner": "a",
+        "rule": {
+          "kind": "income",
+          "a": 50
+        },
+        "shares": [
+          1704,
+          1136
+        ],
+        "estimated": false,
+        "seriesId": "aec6e89a-55ad-4b6f-9b94-ef7b5c07d2bb"
+      },
+      {
+        "id": "b6c69625-c3ff-433d-a5b9-36cd1b72f3e4",
+        "description": "Internet + televisão",
+        "amount": 3990,
+        "due": "2025-03-22",
+        "category": "Internet",
+        "scope": "shared",
+        "owner": "a",
+        "rule": {
+          "kind": "income",
+          "a": 50
+        },
+        "shares": [
+          2394,
+          1596
+        ],
+        "estimated": false,
+        "seriesId": "bb9d5d9f-10ef-479c-a605-43ec3a8dfa6c"
+      },
+      {
+        "id": "7f0e8434-45bc-4cd8-aa26-3043ceef8d13",
+        "description": "Supermercado",
+        "amount": 28000,
+        "due": "2025-03-25",
+        "category": "Supermercado",
+        "scope": "shared",
+        "owner": "a",
+        "rule": {
+          "kind": "income",
+          "a": 50
+        },
+        "shares": [
+          16800,
+          11200
+        ],
+        "estimated": true,
+        "seriesId": "e178a7fd-ba70-4276-a0b8-822bec1df7a4"
+      },
+      {
+        "id": "7a1746b1-bae0-4b53-86ec-c483f76ddbc0",
+        "description": "Passe de transportes",
+        "amount": 4000,
+        "due": "2025-03-12",
+        "category": "Transportes",
+        "scope": "personal",
+        "owner": "a",
+        "rule": {
+          "kind": "equal",
+          "a": 50
+        },
+        "shares": [
+          4000,
+          0
+        ],
+        "estimated": false,
+        "seriesId": "95b82707-74e2-444d-92d6-0c0baf240d26"
+      }
+    ],
+    "series": [
+      {
+        "id": "dcc19d09-0569-41ff-bb2a-5e913fd145af",
+        "type": "income",
+        "start": "2025-01",
+        "day": 1,
+        "income": {
+          "id": "5480bf83-4093-44b2-928d-5d7b05d1a735",
+          "person": "a",
+          "description": "Ordenado · Vanessa",
+          "amount": 180000,
+          "due": "2025-01-01",
+          "estimated": false,
+          "seriesId": "dcc19d09-0569-41ff-bb2a-5e913fd145af"
+        }
+      },
+      {
+        "id": "6ac46b55-eb64-4937-a03d-1a0d53300a00",
+        "type": "income",
+        "start": "2025-01",
+        "day": 1,
+        "income": {
+          "id": "a3c8927b-d1f2-4db1-8be3-e872e5103927",
+          "person": "b",
+          "description": "Ordenado · João",
+          "amount": 120000,
+          "due": "2025-01-01",
+          "estimated": false,
+          "seriesId": "6ac46b55-eb64-4937-a03d-1a0d53300a00"
+        }
+      },
+      {
+        "id": "14257ffb-8111-4e5e-b63e-48ca77e24c95",
+        "type": "expense",
+        "start": "2025-01",
+        "day": 5,
+        "expense": {
+          "id": "7a24f457-14ab-49d4-8974-c992eadd5378",
+          "description": "Renda da casa",
+          "amount": 100000,
+          "due": "2025-01-05",
+          "category": "Habitação",
+          "scope": "shared",
+          "owner": "a",
+          "rule": {
+            "kind": "income",
+            "a": 50
+          },
+          "shares": [
+            60000,
+            40000
+          ],
+          "estimated": false,
+          "seriesId": "14257ffb-8111-4e5e-b63e-48ca77e24c95"
+        }
+      },
+      {
+        "id": "cba84f03-81c2-49e6-86a8-8c9e559139a8",
+        "type": "expense",
+        "start": "2025-01",
+        "day": 15,
+        "expense": {
+          "id": "34580988-c7ba-42d0-82a7-8fabbfca628b",
+          "description": "Eletricidade",
+          "amount": 6850,
+          "due": "2025-01-15",
+          "category": "Energia",
+          "scope": "shared",
+          "owner": "a",
+          "rule": {
+            "kind": "income",
+            "a": 50
+          },
+          "shares": [
+            4110,
+            2740
+          ],
+          "estimated": true,
+          "seriesId": "cba84f03-81c2-49e6-86a8-8c9e559139a8"
+        }
+      },
+      {
+        "id": "aec6e89a-55ad-4b6f-9b94-ef7b5c07d2bb",
+        "type": "expense",
+        "start": "2025-01",
+        "day": 18,
+        "expense": {
+          "id": "72d14c6a-27de-4249-947d-b47651b0eaa7",
+          "description": "Água",
+          "amount": 2840,
+          "due": "2025-01-18",
+          "category": "Água",
+          "scope": "shared",
+          "owner": "a",
+          "rule": {
+            "kind": "income",
+            "a": 50
+          },
+          "shares": [
+            1704,
+            1136
+          ],
+          "estimated": false,
+          "seriesId": "aec6e89a-55ad-4b6f-9b94-ef7b5c07d2bb"
+        }
+      },
+      {
+        "id": "bb9d5d9f-10ef-479c-a605-43ec3a8dfa6c",
+        "type": "expense",
+        "start": "2025-01",
+        "day": 22,
+        "expense": {
+          "id": "23ab3a55-a9d2-47ee-af24-41ed6c7bd934",
+          "description": "Internet + televisão",
+          "amount": 3990,
+          "due": "2025-01-22",
+          "category": "Internet",
+          "scope": "shared",
+          "owner": "a",
+          "rule": {
+            "kind": "income",
+            "a": 50
+          },
+          "shares": [
+            2394,
+            1596
+          ],
+          "estimated": false,
+          "seriesId": "bb9d5d9f-10ef-479c-a605-43ec3a8dfa6c"
+        }
+      },
+      {
+        "id": "e178a7fd-ba70-4276-a0b8-822bec1df7a4",
+        "type": "expense",
+        "start": "2025-01",
+        "day": 25,
+        "expense": {
+          "id": "04cdc37b-6c41-4f42-a99f-0283c5f0476e",
+          "description": "Supermercado",
+          "amount": 28000,
+          "due": "2025-01-25",
+          "category": "Supermercado",
+          "scope": "shared",
+          "owner": "a",
+          "rule": {
+            "kind": "income",
+            "a": 50
+          },
+          "shares": [
+            16800,
+            11200
+          ],
+          "estimated": true,
+          "seriesId": "e178a7fd-ba70-4276-a0b8-822bec1df7a4"
+        }
+      },
+      {
+        "id": "95b82707-74e2-444d-92d6-0c0baf240d26",
+        "type": "expense",
+        "start": "2025-01",
+        "day": 12,
+        "expense": {
+          "id": "daceb782-34ab-491f-b525-518d80b9a3bb",
+          "description": "Passe de transportes",
+          "amount": 4000,
+          "due": "2025-01-12",
+          "category": "Transportes",
+          "scope": "personal",
+          "owner": "a",
+          "rule": {
+            "kind": "equal",
+            "a": 50
+          },
+          "shares": [
+            4000,
+            0
+          ],
+          "estimated": false,
+          "seriesId": "95b82707-74e2-444d-92d6-0c0baf240d26"
+        }
+      }
+    ],
+    "payments": [
+      {
+        "id": "833cae18-f604-42c3-ad53-5be75e36e44f",
+        "expenseId": "7a24f457-14ab-49d4-8974-c992eadd5378",
+        "person": "a",
+        "amount": 80000,
+        "date": "2025-01-05"
+      },
+      {
+        "id": "33c8aac9-0a3f-4272-a4d0-3145faef0916",
+        "expenseId": "7a24f457-14ab-49d4-8974-c992eadd5378",
+        "person": "b",
+        "amount": 20000,
+        "date": "2025-01-05"
+      }
+    ],
+    "transfers": [],
+    "cards": [
+      {
+        "id": "5597e1b3-1166-4d18-b777-a4bceef70307",
+        "name": "O nosso cartão",
+        "owner": "shared",
+        "limit": 200000,
+        "closingDay": 20,
+        "dueDay": 5
+      }
+    ],
+    "goals": [
+      {
+        "id": "f8e62c31-e6de-4ff4-84c7-e1f511a7ddbe",
+        "name": "Fundo de tranquilidade",
+        "target": 600000,
+        "monthly": 30000,
+        "owner": "shared",
+        "start": "2025-01"
+      }
+    ],
+    "plans": [
+      {
+        "id": "2af13dd7-921d-47f3-87d2-7b8e162bede4",
+        "goalId": "f8e62c31-e6de-4ff4-84c7-e1f511a7ddbe",
+        "month": "2025-01",
+        "shares": [
+          15000,
+          15000
+        ]
+      },
+      {
+        "id": "9a23aa42-44d8-4146-8f97-601582394354",
+        "goalId": "f8e62c31-e6de-4ff4-84c7-e1f511a7ddbe",
+        "month": "2025-02",
+        "shares": [
+          15000,
+          15000
+        ]
+      },
+      {
+        "id": "75fd1cce-9143-46d4-8c53-fd44c850e870",
+        "goalId": "f8e62c31-e6de-4ff4-84c7-e1f511a7ddbe",
+        "month": "2025-03",
+        "shares": [
+          15000,
+          15000
+        ]
+      }
+    ],
+    "contributions": [],
+    "projects": [
+      {
+        "id": "844833ab-b7f6-463c-a83a-36d3e2d321f2",
+        "name": "Dar vida à cozinha",
+        "budget": 350000
+      }
+    ]
+  },
+  "expected": {
+    "summaries": [
+      {
+        "month": "2025-01",
+        "who": "joint",
+        "value": {
+          "income": 300000,
+          "shared": 154180,
+          "personal": 4000,
+          "planned": 30000,
+          "available": 270000,
+          "forecast": 181820,
+          "credit": 0,
+          "received": 300000,
+          "estimated": 0,
+          "pendingIncome": 0,
+          "unpaid": 58180,
+          "savingRemaining": 30000,
+          "home": 113680,
+          "expenses": 158180
+        }
+      },
+      {
+        "month": "2025-01",
+        "who": "a",
+        "value": {
+          "income": 180000,
+          "shared": 92508,
+          "personal": 4000,
+          "planned": 15000,
+          "available": 142000,
+          "forecast": 110492,
+          "credit": 20000,
+          "received": 180000,
+          "estimated": 0,
+          "pendingIncome": 0,
+          "unpaid": 36508,
+          "savingRemaining": 15000,
+          "home": 68208,
+          "expenses": 96508
+        }
+      },
+      {
+        "month": "2025-01",
+        "who": "b",
+        "value": {
+          "income": 120000,
+          "shared": 61672,
+          "personal": 0,
+          "planned": 15000,
+          "available": 128000,
+          "forecast": 71328,
+          "credit": -20000,
+          "received": 120000,
+          "estimated": 0,
+          "pendingIncome": 0,
+          "unpaid": 21672,
+          "savingRemaining": 15000,
+          "home": 45472,
+          "expenses": 61672
+        }
+      },
+      {
+        "month": "2025-02",
+        "who": "joint",
+        "value": {
+          "income": 300000,
+          "shared": 149980,
+          "personal": 4000,
+          "planned": 30000,
+          "available": 270000,
+          "forecast": 297840,
+          "credit": 0,
+          "received": 0,
+          "estimated": 0,
+          "pendingIncome": 300000,
+          "unpaid": 212160,
+          "savingRemaining": 60000,
+          "home": 113680,
+          "expenses": 153980
+        }
+      },
+      {
+        "month": "2025-02",
+        "who": "a",
+        "value": {
+          "income": 180000,
+          "shared": 89988,
+          "personal": 4000,
+          "planned": 15000,
+          "available": 142000,
+          "forecast": 181504,
+          "credit": 20000,
+          "received": 0,
+          "estimated": 0,
+          "pendingIncome": 180000,
+          "unpaid": 130496,
+          "savingRemaining": 30000,
+          "home": 68208,
+          "expenses": 93988
+        }
+      },
+      {
+        "month": "2025-02",
+        "who": "b",
+        "value": {
+          "income": 120000,
+          "shared": 59992,
+          "personal": 0,
+          "planned": 15000,
+          "available": 128000,
+          "forecast": 116336,
+          "credit": -20000,
+          "received": 0,
+          "estimated": 0,
+          "pendingIncome": 120000,
+          "unpaid": 81664,
+          "savingRemaining": 30000,
+          "home": 45472,
+          "expenses": 59992
+        }
+      },
+      {
+        "month": "2025-03",
+        "who": "joint",
+        "value": {
+          "income": 300000,
+          "shared": 149980,
+          "personal": 4000,
+          "planned": 30000,
+          "available": 270000,
+          "forecast": 413860,
+          "credit": 0,
+          "received": 0,
+          "estimated": 0,
+          "pendingIncome": 600000,
+          "unpaid": 366140,
+          "savingRemaining": 90000,
+          "home": 113680,
+          "expenses": 153980
+        }
+      },
+      {
+        "month": "2025-03",
+        "who": "a",
+        "value": {
+          "income": 180000,
+          "shared": 89988,
+          "personal": 4000,
+          "planned": 15000,
+          "available": 142000,
+          "forecast": 252516,
+          "credit": 20000,
+          "received": 0,
+          "estimated": 0,
+          "pendingIncome": 360000,
+          "unpaid": 224484,
+          "savingRemaining": 45000,
+          "home": 68208,
+          "expenses": 93988
+        }
+      },
+      {
+        "month": "2025-03",
+        "who": "b",
+        "value": {
+          "income": 120000,
+          "shared": 59992,
+          "personal": 0,
+          "planned": 15000,
+          "available": 128000,
+          "forecast": 161344,
+          "credit": -20000,
+          "received": 0,
+          "estimated": 0,
+          "pendingIncome": 240000,
+          "unpaid": 141656,
+          "savingRemaining": 45000,
+          "home": 45472,
+          "expenses": 59992
+        }
+      }
+    ],
+    "settlement": [
+      20000,
+      -20000
+    ],
+    "cardUsed": 24900,
+    "flow": [
+      {
+        "id": "a3c8927b-d1f2-4db1-8be3-e872e5103927",
+        "date": "2025-01-01",
+        "description": "Ordenado · João",
+        "category": "Rendimento",
+        "person": "b",
+        "amount": 120000,
+        "state": "realized",
+        "type": "Rendimento"
+      },
+      {
+        "id": "5480bf83-4093-44b2-928d-5d7b05d1a735",
+        "date": "2025-01-01",
+        "description": "Ordenado · Vanessa",
+        "category": "Rendimento",
+        "person": "a",
+        "amount": 180000,
+        "state": "realized",
+        "type": "Rendimento"
+      },
+      {
+        "id": "833cae18-f604-42c3-ad53-5be75e36e44f",
+        "date": "2025-01-05",
+        "description": "Renda da casa",
+        "category": "Habitação",
+        "person": "a",
+        "amount": -80000,
+        "state": "realized",
+        "type": "Pagamento"
+      },
+      {
+        "id": "33c8aac9-0a3f-4272-a4d0-3145faef0916",
+        "date": "2025-01-05",
+        "description": "Renda da casa",
+        "category": "Habitação",
+        "person": "b",
+        "amount": -20000,
+        "state": "realized",
+        "type": "Pagamento"
+      },
+      {
+        "id": "daceb782-34ab-491f-b525-518d80b9a3bb",
+        "date": "2025-01-12",
+        "description": "Passe de transportes",
+        "category": "Transportes",
+        "person": "a",
+        "amount": -4000,
+        "state": "expected",
+        "type": "Por pagar"
+      },
+      {
+        "id": "34580988-c7ba-42d0-82a7-8fabbfca628b",
+        "date": "2025-01-15",
+        "description": "Eletricidade",
+        "category": "Energia",
+        "person": "joint",
+        "amount": -6850,
+        "state": "expected",
+        "type": "Por pagar"
+      },
+      {
+        "id": "72d14c6a-27de-4249-947d-b47651b0eaa7",
+        "date": "2025-01-18",
+        "description": "Água",
+        "category": "Água",
+        "person": "joint",
+        "amount": -2840,
+        "state": "expected",
+        "type": "Por pagar"
+      },
+      {
+        "id": "23ab3a55-a9d2-47ee-af24-41ed6c7bd934",
+        "date": "2025-01-22",
+        "description": "Internet + televisão",
+        "category": "Internet",
+        "person": "joint",
+        "amount": -3990,
+        "state": "expected",
+        "type": "Por pagar"
+      },
+      {
+        "id": "04cdc37b-6c41-4f42-a99f-0283c5f0476e",
+        "date": "2025-01-25",
+        "description": "Supermercado",
+        "category": "Supermercado",
+        "person": "joint",
+        "amount": -28000,
+        "state": "expected",
+        "type": "Por pagar"
+      },
+      {
+        "id": "b043fdcb-d108-49eb-9cc0-7c9a749f6ecb",
+        "date": "2025-01-28",
+        "description": "Projeto e medições",
+        "category": "Obras",
+        "person": "joint",
+        "amount": -12500,
+        "state": "expected",
+        "type": "Por pagar"
+      },
+      {
+        "id": "2af13dd7-921d-47f3-87d2-7b8e162bede4",
+        "date": "2025-01-31",
+        "description": "Fundo de tranquilidade",
+        "category": "Poupança",
+        "person": "joint",
+        "amount": -30000,
+        "state": "expected",
+        "type": "Poupança planeada"
+      }
+    ],
+    "csv": "﻿\"Data\";\"Descrição\";\"Categoria\";\"Pessoa\";\"Montante EUR\";\"Estado\";\"Tipo\"\r\n\"01/01/2025\";\"Ordenado · João\";\"Rendimento\";\"João\";\"1200,00\";\"Realizado\";\"Rendimento\"\r\n\"01/01/2025\";\"Ordenado · Vanessa\";\"Rendimento\";\"Vanessa\";\"1800,00\";\"Realizado\";\"Rendimento\"\r\n\"05/01/2025\";\"Renda da casa\";\"Habitação\";\"Vanessa\";\"-800,00\";\"Realizado\";\"Pagamento\"\r\n\"05/01/2025\";\"Renda da casa\";\"Habitação\";\"João\";\"-200,00\";\"Realizado\";\"Pagamento\"\r\n\"12/01/2025\";\"Passe de transportes\";\"Transportes\";\"Vanessa\";\"-40,00\";\"Previsto\";\"Por pagar\"\r\n\"15/01/2025\";\"Eletricidade\";\"Energia\";\"Casal\";\"-68,50\";\"Previsto\";\"Por pagar\"\r\n\"18/01/2025\";\"Água\";\"Água\";\"Casal\";\"-28,40\";\"Previsto\";\"Por pagar\"\r\n\"22/01/2025\";\"Internet + televisão\";\"Internet\";\"Casal\";\"-39,90\";\"Previsto\";\"Por pagar\"\r\n\"25/01/2025\";\"Supermercado\";\"Supermercado\";\"Casal\";\"-280,00\";\"Previsto\";\"Por pagar\"\r\n\"28/01/2025\";\"Projeto e medições\";\"Obras\";\"Casal\";\"-125,00\";\"Previsto\";\"Por pagar\"\r\n\"31/01/2025\";\"Fundo de tranquilidade\";\"Poupança\";\"Casal\";\"-300,00\";\"Previsto\";\"Poupança planeada\""
+  }
+}

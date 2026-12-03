@@ -1,0 +1,396 @@
+[data-ec-motion='full'] {
+  --ec-motion-out: cubic-bezier(0.22, 0.68, 0.28, 1);
+  --ec-motion-settle: cubic-bezier(0.21, 0.78, 0.28, 1);
+}
+
+[data-ec-motion='full'] [data-ec-reveal] {
+  animation: ec-arrive 460ms var(--ec-motion-out) backwards;
+}
+
+[data-ec-motion='full'] [data-ec-reveal='second'] {
+  animation-delay: 90ms;
+}
+
+[data-ec-motion='full'] [data-ec-reveal='third'] {
+  animation-delay: 160ms;
+}
+
+[data-ec-motion='full'] [data-ec-reveal='fourth'] {
+  animation-delay: 225ms;
+}
+
+[data-ec-motion='full'] [data-ec-reveal='second'] {
+  --ec-count-delay: 135ms;
+}
+
+[data-ec-motion='full'] [data-ec-reveal='third'] {
+  --ec-count-delay: 205ms;
+}
+
+[data-ec-motion='full'] [data-ec-reveal='fourth'] {
+  --ec-count-delay: 265ms;
+}
+
+[data-ec-motion='full'] .ec-amount:has(> [data-ec-count]) > .ec-amount-final {
+  color: transparent;
+}
+
+[data-ec-motion='full'] .ec-amount > [data-ec-count] {
+  visibility: visible;
+  transform-origin: left center;
+  animation: ec-count var(--ec-count-duration, 550ms) var(--ec-count-delay, 0ms) linear both;
+}
+
+[data-ec-motion='full'] .progress > span {
+  transform-origin: left center;
+  animation: ec-grow 510ms 100ms var(--ec-motion-settle) backwards;
+}
+
+[data-ec-motion='full'] [data-ec-shine] {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+}
+
+[data-ec-motion='full'] [data-ec-shine]::after {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 0 auto 0 -38%;
+  width: 42%;
+  background: linear-gradient(105deg, transparent, #e5bb7d30 56%, transparent);
+  pointer-events: none;
+  animation: ec-sweep 570ms 100ms var(--ec-motion-out) both;
+}
+
+[data-ec-motion='full'] :is(.btn, .icon-btn, .ec-segmented button, .ec-tablist button) {
+  transition:
+    transform 165ms var(--ec-motion-settle),
+    border-color 145ms ease-out,
+    box-shadow 170ms ease-out;
+}
+
+[data-ec-motion='full'] :is(.btn, .icon-btn):hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 14px color-mix(in srgb, var(--ec-accent) 23%, transparent);
+}
+
+[data-ec-motion='full']
+  :is(.btn, .icon-btn, .ec-segmented button, .ec-tablist button):active:not(:disabled) {
+  transform: translateY(1px) scale(0.96);
+  box-shadow: none;
+}
+
+[data-ec-motion='full'] .ec-segmented button[aria-pressed='true'] {
+  animation: ec-select-tap 230ms var(--ec-motion-settle) backwards;
+}
+
+[data-ec-motion='full'] .ec-tablist button[aria-selected='true'] {
+  animation: ec-tab-accent 240ms var(--ec-motion-out) backwards;
+}
+
+[data-ec-motion='full'] :is(.ec-field, .data-form .field) :is(input, textarea, select) {
+  transition:
+    border-color 160ms ease-out,
+    box-shadow 175ms var(--ec-motion-out);
+}
+
+[data-ec-motion='full'] :is(.ec-field, .data-form .field) :is(input, textarea, select):focus {
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--ec-accent) 20%, transparent);
+}
+
+[data-ec-motion='full'] :is(.ec-field-error, .form-error) {
+  animation: ec-note 205ms var(--ec-motion-out) backwards;
+}
+
+[data-ec-motion='full'] :is(.ec-select > svg, .ec-disclosure summary svg) {
+  transition: transform 225ms var(--ec-motion-settle);
+}
+
+[data-ec-motion='full'] .ec-picker-dialog[open] {
+  animation: ec-picker-arrive 165ms var(--ec-motion-out) backwards;
+}
+
+@keyframes ec-picker-arrive {
+  from {
+    transform: translateY(5px) scale(0.985);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+}
+
+@supports (appearance: base-select) {
+  [data-ec-motion='full'] .ec-select select:open::picker(select) {
+    transform-origin: top center;
+    animation: ec-picker 250ms var(--ec-motion-settle) backwards;
+  }
+
+  [data-ec-motion='full'] .ec-select option {
+    transition:
+      background-color 135ms ease-out,
+      color 135ms ease-out;
+  }
+}
+
+[data-ec-motion='full'] .ec-choice input {
+  transition:
+    scale 165ms var(--ec-motion-settle),
+    background-color 140ms ease-out,
+    border-color 140ms ease-out;
+}
+
+[data-ec-motion='full'] .ec-choice input:active {
+  scale: 0.85;
+}
+
+[data-ec-motion='full'] .ec-choice input:not([role='switch']):checked::after {
+  animation: ec-choice-mark 210ms var(--ec-motion-settle) backwards;
+}
+
+[data-ec-motion='full'] tbody tr {
+  animation: ec-note 230ms var(--ec-motion-out) backwards;
+  transition: background-color 165ms ease-out;
+}
+
+[data-ec-motion='full'] tbody tr:nth-child(2) {
+  animation-delay: 28ms;
+}
+
+[data-ec-motion='full'] tbody tr:nth-child(n + 3) {
+  animation-delay: 56ms;
+}
+
+[data-ec-motion='full'] td:first-child {
+  transition: box-shadow 165ms ease-out;
+}
+
+[data-ec-motion='full'] .ec-page-number,
+[data-ec-motion='full'] .empty {
+  animation: ec-note 240ms var(--ec-motion-out) backwards;
+}
+
+[data-ec-motion='full'] .empty-icon {
+  animation: ec-stamp 330ms var(--ec-motion-out) backwards;
+}
+
+[data-ec-motion='full'] :is(.badge, .avatar) {
+  animation: ec-note 230ms var(--ec-motion-out) backwards;
+  animation-delay: 70ms;
+}
+
+[data-ec-motion='full'] .ec-choice input[role='switch']::after {
+  inset-inline: 3px auto;
+  transition: transform 175ms var(--ec-motion-settle);
+}
+
+[data-ec-motion='full'] .ec-choice input[role='switch']:checked::after {
+  transform: translateX(13px);
+}
+
+[data-ec-motion='full'] :is(.ec-tabs [role='tabpanel']:not([hidden]), .ec-disclosure[open] > div) {
+  animation: ec-note 220ms var(--ec-motion-out) backwards;
+}
+
+[data-ec-motion='full'] .modal[open] {
+  animation: ec-arrive 280ms var(--ec-motion-out) backwards;
+}
+
+[data-ec-motion='full'] .modal[open]::backdrop {
+  animation: ec-backdrop 230ms ease-out backwards;
+}
+
+[data-ec-motion='full'] .ec-notice {
+  animation: ec-note 250ms var(--ec-motion-out) backwards;
+}
+
+[data-ec-motion='full'] .ec-notice-success > svg,
+[data-ec-motion='full'] [data-ec-export-check] {
+  animation: ec-stamp 370ms 25ms var(--ec-motion-settle) backwards;
+}
+
+[data-ec-motion='full'] .ec-notice-success::before {
+  content: '';
+  position: absolute;
+  inset: 50% auto auto 12px;
+  width: 17px;
+  height: 17px;
+  margin-top: -8.5px;
+  border: 1px solid var(--ec-success);
+  border-radius: 50%;
+  pointer-events: none;
+  animation: ec-ring 385ms 45ms var(--ec-motion-out) both;
+}
+
+[data-ec-motion='full'] .ec-notice-success {
+  position: relative;
+}
+
+[data-ec-motion='full'] .ec-skeleton i {
+  position: relative;
+  overflow: hidden;
+}
+
+[data-ec-motion='full'] .ec-skeleton i::after {
+  content: '';
+  position: absolute;
+  inset: 0 auto 0 -46%;
+  width: 46%;
+  background: linear-gradient(95deg, transparent, var(--ec-surface), transparent);
+  animation: ec-sweep 740ms var(--ec-motion-out) both;
+}
+
+[data-ec-effects='off'] [data-ec-shine]::after,
+[data-ec-effects='off'] .ec-notice-success::before,
+[data-ec-effects='off'] .ec-skeleton i::after {
+  visibility: hidden;
+}
+
+@keyframes ec-arrive {
+  0% {
+    opacity: 0;
+    transform: translateY(11px) scale(0.988);
+  }
+  68% {
+    opacity: 1;
+    transform: translateY(-2px) scale(1.002);
+  }
+  100% {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes ec-count {
+  0% {
+    opacity: 0.65;
+    transform: translateY(3px);
+  }
+  78% {
+    opacity: 1;
+    transform: translateY(-1px);
+  }
+  100% {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes ec-select-tap {
+  0% {
+    scale: 0.94;
+  }
+  62% {
+    scale: 1.025;
+  }
+  100% {
+    scale: 1;
+  }
+}
+
+@keyframes ec-tab-accent {
+  from {
+    border-color: transparent;
+  }
+  to {
+    border-color: var(--ec-accent);
+  }
+}
+
+@keyframes ec-picker {
+  0% {
+    transform: translateY(-6px) scaleY(0.91);
+  }
+  70% {
+    transform: translateY(1px) scaleY(1.012);
+  }
+  100% {
+    transform: none;
+  }
+}
+
+@keyframes ec-choice-mark {
+  0% {
+    opacity: 0;
+    scale: 0.5;
+  }
+  62% {
+    opacity: 1;
+    scale: 1.18;
+  }
+  100% {
+    opacity: 1;
+    scale: 1;
+  }
+}
+
+@keyframes ec-grow {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes ec-sweep {
+  0% {
+    opacity: 0;
+    transform: translateX(0);
+  }
+  25% {
+    opacity: 0.75;
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(350%);
+  }
+}
+
+@keyframes ec-note {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes ec-backdrop {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes ec-stamp {
+  0% {
+    transform: scale(0.65);
+  }
+  54% {
+    transform: scale(1.17);
+  }
+  100% {
+    transform: none;
+  }
+}
+
+@keyframes ec-ring {
+  0% {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  18% {
+    opacity: 0.65;
+  }
+  100% {
+    opacity: 0;
+    transform: scale(2.05);
+  }
+}

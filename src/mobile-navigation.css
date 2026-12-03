@@ -1,0 +1,86 @@
+.mobile-trail {
+  position: absolute;
+  inset: 9px 13px auto;
+  width: calc(100% - 26px);
+  height: 36px;
+  overflow: visible;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.mobile-trail path {
+  fill: none;
+  stroke-linecap: round;
+  stroke: var(--ec-accent);
+}
+
+.mobile-trail-glow {
+  stroke-width: 6;
+  opacity: 0.55;
+  filter: blur(3px);
+}
+
+.mobile-trail-line {
+  stroke-width: 1.6;
+}
+
+.mobile-trail circle {
+  fill: #fff1ce;
+}
+
+@media (max-width: 700px) {
+  .workspace-shell.graphite.app-shell .mobile-navigation {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    background: color-mix(in srgb, var(--ec-bg) 96%, transparent);
+    padding: 9px 13px calc(7px + env(safe-area-inset-bottom));
+  }
+
+  .workspace-shell.graphite.app-shell .mobile-navigation > button {
+    position: relative;
+    isolation: isolate;
+    justify-content: center;
+    min-width: 0;
+    min-height: 43px;
+    gap: 6px;
+    padding: 4px 0;
+    border-radius: 8px;
+    font-size: 10px;
+  }
+
+  .workspace-shell.graphite.app-shell .mobile-navigation > button[aria-current] {
+    color: var(--ec-accent);
+    font-weight: 700;
+  }
+
+  .mobile-navigation > button[aria-current]::before {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset: 0 max(3px, calc((100% - 54px) / 2)) auto;
+    height: 27px;
+    border: 1px solid var(--ec-border);
+    border-radius: 8px;
+    background: var(--ec-inset);
+  }
+
+  html[data-motion='full'] .mobile-navigation > button[aria-current]::before {
+    animation: mobile-trail-arrival 220ms 145ms cubic-bezier(0.2, 0.75, 0.3, 1) backwards;
+  }
+
+  @keyframes mobile-trail-arrival {
+    0% {
+      opacity: 0;
+      transform: scale(0.76);
+      border-color: var(--ec-accent);
+    }
+    65% {
+      opacity: 1;
+      transform: scale(1.06);
+      border-color: var(--ec-accent);
+    }
+    100% {
+      transform: scale(1);
+    }
+  }
+}

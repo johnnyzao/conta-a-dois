@@ -1,0 +1,87 @@
+.menu-motion-study :is(.menu-motion-controls, .menu-motion-timeline) {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  margin-block: 13px;
+}
+
+.menu-motion-controls label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.menu-motion-study .menu-motion-controls :is(button, select) {
+  padding: 6px 11px;
+  color: var(--study-ink);
+  background: var(--study-panel);
+  border: 1px solid var(--study-line);
+  border-radius: 7px;
+}
+
+.menu-motion-study input {
+  accent-color: var(--study-accent);
+}
+
+.menu-motion-timeline input {
+  flex: 1;
+  min-width: 100px;
+}
+
+.menu-motion-timeline output {
+  min-width: 6ch;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.menu-motion-sample.workspace-shell.graphite.app-shell {
+  position: relative;
+  min-height: 545px;
+  overflow: hidden;
+  border: 1px solid var(--ec-border);
+  border-radius: 12px;
+}
+
+.menu-motion-sample.workspace-shell.graphite.app-shell .sidebar {
+  position: absolute;
+  visibility: visible;
+  transform: none;
+}
+
+.menu-motion-sample.workspace-shell.graphite.app-shell .app-content {
+  min-height: 0;
+}
+
+.menu-motion-sample[data-resetting] * {
+  transition: none !important;
+}
+
+.menu-motion-balance {
+  margin: clamp(9px, 2.5vw, 26px);
+  padding: clamp(8px, 1.8vw, 23px);
+  background: var(--ec-balance-surface);
+  border: 1px solid var(--ec-border);
+  border-radius: 9px;
+}
+
+.menu-motion-balance strong {
+  display: block;
+  font-size: clamp(16px, 5vw, 58px);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.12;
+}
+
+.month-study-scene {
+  display: grid;
+  justify-items: start;
+  gap: 16px;
+  padding: clamp(12px, 2.5vw, 26px);
+  border: 1px solid var(--ec-border);
+  border-radius: 12px;
+}
+
+.month-study-scene .menu-motion-balance {
+  justify-self: stretch;
+  margin: 0;
+}

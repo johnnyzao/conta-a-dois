@@ -1,0 +1,466 @@
+.identity-preview-top {
+  min-height: 62px;
+  padding: 9px clamp(16px, 4vw, 50px);
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 23px;
+  background: var(--em-espresso);
+  color: var(--em-ivory);
+  border-bottom: 1px solid #f7f2e932;
+}
+
+.identity-preview-top nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.identity-preview-top nav a,
+.identity-preview-current,
+.catalog-index a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 38px;
+  padding: 6px 9px;
+  border-radius: 7px;
+  font-size: 13px;
+}
+
+.identity-preview-top nav a[aria-current] {
+  background: var(--em-ivory);
+  color: var(--em-espresso);
+}
+
+.identity-preview-current {
+  margin-left: auto;
+  color: var(--em-gold);
+}
+
+.identity-motion-toolbar,
+.identity-motion-playback,
+.identity-motion-options,
+.identity-motion-slider {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.identity-motion-toolbar {
+  justify-content: space-between;
+  padding: 7px clamp(16px, 4vw, 50px);
+  border-bottom: 1px solid #f7f2e932;
+  background: #211a14;
+  color: var(--em-ivory);
+  font-size: 13px;
+}
+
+.identity-motion-toolbar :is(button, select) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 5px 9px;
+  border: 1px solid #dabc9890;
+  border-radius: 7px;
+  background: #2e241c;
+  color: inherit;
+}
+
+.identity-motion-playback > button:first-child {
+  min-width: 98px;
+}
+
+.identity-motion-toolbar input {
+  accent-color: var(--em-gold);
+}
+
+.identity-motion-slider input {
+  width: clamp(90px, 14vw, 190px);
+}
+
+.identity-motion-slider output {
+  width: 40px;
+  font-variant-numeric: tabular-nums;
+}
+
+.identity-motion-options > label {
+  display: inline-flex;
+  min-height: 32px;
+  align-items: center;
+  gap: 4px;
+}
+
+.identity-motion-toolbar :is(button, select, input):focus-visible {
+  outline: 2px solid var(--em-gold);
+  outline-offset: 3px;
+}
+
+.catalog,
+.study-main {
+  min-width: 0;
+  width: min(100%, 1290px);
+  margin-inline: auto;
+  padding: clamp(24px, 4.5vw, 64px) clamp(16px, 4vw, 48px) 46px;
+}
+
+.catalog-heading,
+.study-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.catalog-heading h1,
+.study-heading h1 {
+  font-size: clamp(32px, 4.4vw, 54px);
+  font-weight: 625;
+  line-height: 1.04;
+  letter-spacing: -0.053em;
+}
+
+.study-heading h1 {
+  font-size: clamp(30px, 4vw, 45px);
+}
+.study-heading {
+  margin-bottom: 17px;
+}
+
+.catalog-heading p,
+.study-heading p {
+  margin-top: 8px;
+  color: var(--ec-muted);
+}
+
+.catalog-index {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 22px;
+  padding-block: 5px;
+  border-block: 1px solid var(--ec-border);
+}
+
+.catalog-index a {
+  color: var(--ec-accent);
+}
+.catalog-index a:hover {
+  background: var(--ec-inset);
+}
+
+.catalog-grid {
+  display: grid;
+  align-items: start;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.catalog-card {
+  scroll-margin-top: 16px;
+}
+.catalog-examples {
+  display: grid;
+  gap: 17px;
+}
+
+.catalog-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.catalog-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 12px;
+}
+
+.catalog-fields .ec-field:nth-child(4) {
+  grid-column: 1 / -1;
+}
+.catalog-fields > button {
+  justify-self: start;
+}
+.catalog-examples .ec-segmented {
+  justify-self: start;
+}
+
+.catalog-dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  padding: 0 22px 22px;
+}
+
+.study-shell {
+  min-height: calc(100svh - 62px);
+}
+
+.study-agenda {
+  display: grid;
+  grid-template-columns: 186px minmax(0, 1fr);
+}
+
+.study-agenda .study-main {
+  padding-top: 35px;
+}
+
+.study-rail {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 31px 14px;
+  border-right: 1px solid var(--ec-border);
+  background: #211b16;
+}
+
+.study-rail a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  color: var(--ec-muted);
+  font-size: 13px;
+}
+
+.study-rail a:first-child,
+.study-rail a:hover {
+  background: var(--ec-inset);
+  color: var(--ec-ink);
+}
+
+.study-period,
+.study-people,
+.study-expense-filter {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.study-period > span {
+  min-width: 104px;
+  color: var(--ec-ink);
+  text-align: center;
+  font-weight: 620;
+}
+
+.study-perspective {
+  margin-bottom: 17px;
+}
+
+.study-board {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+  align-items: start;
+  gap: 16px;
+}
+
+.study-primary,
+.study-secondary {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  min-width: 0;
+  gap: 14px;
+}
+
+.study-saldo:not(.study-em-comum) .ec-balance {
+  --ec-balance-surface: radial-gradient(ellipse at 95% 6%, #513c28, #272019 70%);
+}
+.study-agenda .ec-balance > strong {
+  font-size: clamp(29px, 4.3vw, 57px);
+}
+
+.study-card,
+.study-dialog-data {
+  display: grid;
+  gap: 14px;
+}
+
+.study-card-usage {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 6px;
+}
+
+.study-card-usage .progress {
+  grid-column: 1 / -1;
+}
+
+.study-muted {
+  color: var(--ec-muted);
+  font-size: 13px;
+}
+
+.study-expense-filter {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.study-table-link {
+  padding: 3px 0;
+  background: transparent;
+  color: var(--ec-accent);
+  text-align: left;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.study-agenda-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.study-saldo-list {
+  display: none;
+}
+
+.study-agenda-list li + li {
+  border-top: 1px solid var(--ec-border);
+}
+
+.study-agenda-list button {
+  display: grid;
+  width: 100%;
+  grid-template-columns: 45px minmax(0, 1fr) auto 15px;
+  align-items: center;
+  gap: clamp(6px, 1vw, 13px);
+  padding: 12px 0;
+  background: transparent;
+  text-align: left;
+}
+
+.study-agenda-list button:hover {
+  background: var(--ec-inset);
+}
+
+.study-agenda-list time {
+  display: grid;
+  place-items: center;
+  min-height: 40px;
+  border: 1px solid var(--ec-border);
+  border-radius: 7px;
+  color: var(--ec-accent);
+  font-weight: 640;
+  font-variant-numeric: tabular-nums;
+}
+
+.study-expense-name,
+.study-expense-value {
+  display: grid;
+  gap: 4px;
+}
+
+.study-expense-name {
+  overflow-wrap: anywhere;
+}
+.study-expense-name small {
+  color: var(--ec-muted);
+}
+.study-expense-value {
+  justify-items: end;
+  font-weight: 660;
+}
+
+.study-settlement {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.study-settlement-amount {
+  display: grid;
+  margin-left: auto;
+  text-align: right;
+}
+
+.study-settlement-amount strong {
+  font-size: 21px;
+}
+.study-settlement-amount > span {
+  color: var(--ec-muted);
+  font-size: 12px;
+}
+.study-card .bank-card {
+  width: 100%;
+  margin: 0;
+}
+.study-card-art {
+  border-radius: 12px;
+}
+[data-ec-motion='full'] .study-card-art::after {
+  z-index: 1;
+}
+.study-card-usage {
+  color: var(--ec-muted);
+  font-size: 13px;
+}
+.study-card-usage b {
+  color: var(--ec-ink);
+}
+.study-dialog-data {
+  grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
+  padding: 18px 22px;
+}
+
+@media (max-width: 940px) {
+  .study-agenda {
+    grid-template-columns: 1fr;
+  }
+  .study-rail {
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding: 8px 14px;
+    border-right: 0;
+    border-bottom: 1px solid var(--ec-border);
+  }
+}
+
+@media (max-width: 710px) {
+  .catalog-grid,
+  .study-board {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .identity-preview-current {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 580px) {
+  .study-saldo-table {
+    display: none;
+  }
+  .study-saldo-list {
+    display: block;
+  }
+}
+
+@media (max-width: 390px) {
+  .catalog-fields {
+    grid-template-columns: 1fr;
+  }
+  .study-agenda-list button {
+    grid-template-columns: 38px minmax(0, 1fr) auto;
+  }
+  .study-agenda-list button > svg {
+    display: none;
+  }
+  .study-agenda-list :is(.study-expense-value, time) {
+    font-size: 12px;
+  }
+}
